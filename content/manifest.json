@@ -1,0 +1,13 @@
+{
+  "formatVersion": 1,
+  "contentVersion": "2026-12-09-books",
+  "files": {
+    "sbas": "sbas.json",
+    "moreSbas": ["book-sbas.json"],
+    "flashcards": "flashcards.json",
+    "moreFlashcards": ["guide-cards.json", "book-cards.json"],
+    "papers": "papers.json",
+    "morePapers": ["guide-papers.json"],
+    "legends": "legends.json"
+  }
+}

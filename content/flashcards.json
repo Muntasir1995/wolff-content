@@ -1,0 +1,248 @@
+{
+  "formatVersion": 1,
+  "items": [
+    {
+      "id": "fc-class-garden",
+      "region": "hip",
+      "topics": ["femoral neck fracture", "classification"],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Garden classification (intracapsular femoral neck fractures)",
+      "image": { "file": "garden.png", "alt": "Schematic of Garden stages I to IV: I incomplete and valgus-impacted, II complete undisplaced, III partly displaced with the head rotated, IV fully displaced with trabeculae realigned.", "credit": "Original schematic, not to scale" },
+      "back": "I – incomplete / valgus-impacted\nII – complete, undisplaced\nIII – complete, partially displaced\nIV – complete, fully displaced\nTip: in practice it's grouped as undisplaced (I–II) vs displaced (III–IV).",
+      "paperIds": ["paper-faith-2017", "paper-health-2019"],
+      "sources": [
+        { "name": "PubMed: Garden, low-angle fixation in fractures of the femoral neck, JBJS Br 1961", "version": "1961", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Garden+low-angle+fixation+fractures+femoral+neck+1961", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-class-schatzker",
+      "region": "knee",
+      "topics": ["tibial plateau fracture", "classification"],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Schatzker classification (tibial plateau fractures)",
+      "back": "I – lateral split\nII – lateral split-depression\nIII – lateral pure depression\nIV – medial plateau\nV – bicondylar\nVI – metaphyseal–diaphyseal dissociation\nTip: IV–VI are usually higher energy; check soft tissues and compartments.",
+      "sources": [
+        { "name": "PubMed: Schatzker et al., the tibial plateau fracture, Clin Orthop 1979", "version": "1979", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Schatzker+tibial+plateau+fracture+Toronto+experience+1979", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-class-gustilo",
+      "region": "trauma",
+      "topics": ["open fractures", "classification"],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Gustilo–Anderson classification (open fractures)",
+      "back": "I – wound <1 cm, clean\nII – wound 1–10 cm, no extensive soft-tissue damage\nIIIA – extensive damage/high energy but adequate cover\nIIIB – periosteal stripping, needs flap cover\nIIIC – arterial injury needing repair\nTip: assign the grade after debridement.",
+      "sources": [
+        { "name": "PubMed: Gustilo & Anderson, JBJS Am 1976; Gustilo et al., J Trauma 1984", "version": "1976/1984", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gustilo+Anderson+open+fractures+classification", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-class-weber",
+      "region": "foot_ankle",
+      "topics": ["ankle fracture", "classification"],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Weber classification (lateral malleolus fractures)",
+      "back": "A – below the syndesmosis\nB – at the level of the syndesmosis\nC – above the syndesmosis (syndesmosis likely injured)\nTip: stability depends on the medial side and the syndesmosis, not the letter alone.",
+      "sources": [
+        { "name": "PubMed search: Danis-Weber ankle fracture classification", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Danis+Weber+ankle+fracture+classification", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-class-salter-harris",
+      "region": "paediatrics",
+      "topics": ["physeal injury", "classification"],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Salter–Harris classification (physeal fractures)",
+      "back": "I – through the physis\nII – physis + metaphysis (most common)\nIII – physis + epiphysis (intra-articular)\nIV – metaphysis + physis + epiphysis\nV – crush of the physis\nTip: III and IV need anatomical reduction; growth-arrest risk rises with grade.",
+      "sources": [
+        { "name": "PubMed: Salter & Harris, injuries involving the epiphyseal plate, JBJS Am 1963", "version": "1963", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Salter+Harris+injuries+involving+the+epiphyseal+plate+1963", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-kocher-criteria",
+      "region": "paediatrics",
+      "topics": ["septic arthritis"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Kocher criteria: septic arthritis vs transient synovitis of the hip in children",
+      "back": "1 Non-weight-bearing\n2 Temperature >38.5 °C\n3 ESR >40 mm/h\n4 WCC >12 ×10⁹/L\nAll 4 → ~99% predicted probability in the original cohort. Caird later added CRP >20 mg/L.",
+      "sources": [
+        { "name": "PubMed: Kocher et al., JBJS Am 1999", "version": "1999", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kocher+differentiating+septic+arthritis+transient+synovitis+hip+children+1999", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-klein-line",
+      "region": "paediatrics",
+      "topics": ["SUFE"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Klein's line",
+      "back": "A line along the superior femoral neck on the AP radiograph.\nNormally it intersects the lateral epiphysis.\nIn SUFE it misses the epiphysis or cuts less of it (Trethowan's sign).\nA frog-leg lateral view is more sensitive.",
+      "sources": [
+        { "name": "PubMed search: Klein's line slipped capital femoral epiphysis", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Klein+line+slipped+capital+femoral+epiphysis", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-simmonds-thompson",
+      "region": "foot_ankle",
+      "topics": ["Achilles tendon rupture"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Simmonds–Thompson test",
+      "back": "With the patient prone, squeeze the calf.\nNo passive plantarflexion = Achilles tendon rupture.\nPair it with the Matles test (loss of resting plantarflexion with the knee flexed) and a palpable gap.",
+      "sources": [
+        { "name": "PubMed search: Thompson test Achilles tendon rupture", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Thompson+test+Achilles+tendon+rupture+diagnosis", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-ottawa-ankle",
+      "region": "foot_ankle",
+      "topics": ["ankle injury", "imaging"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Ottawa ankle rules: when to X-ray the ankle",
+      "back": "Pain in the malleolar zone AND either:\n• bone tenderness at the posterior edge/tip of the lateral or medial malleolus (distal 6 cm), or\n• unable to bear weight for 4 steps, both straight after injury and in ED.\n(The foot rules use the base of the 5th metatarsal and the navicular.)",
+      "sources": [
+        { "name": "PubMed: Stiell et al., Ottawa ankle rules 1992", "version": "1992", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Stiell+Ottawa+ankle+rules", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-unhappy-triad",
+      "region": "knee",
+      "topics": ["ligament injury"],
+      "status": "draft",
+      "deck": "core",
+      "front": "O'Donoghue's 'unhappy triad'",
+      "back": "ACL + MCL + medial meniscus injury.\nExam nuance: acute ACL tears are more often accompanied by LATERAL meniscal tears.",
+      "sources": [
+        { "name": "PubMed search: O'Donoghue unhappy triad knee", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=unhappy+triad+knee+O%27Donoghue", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-femoral-head-supply",
+      "region": "hip",
+      "topics": ["anatomy", "blood supply"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Main blood supply to the adult femoral head",
+      "back": "Deep branch of the medial femoral circumflex artery → lateral epiphyseal (retinacular) vessels.\nThe artery of the ligamentum teres (from the obturator) contributes little in adults.\nRelevant to displaced intracapsular fractures and surgical dislocation (Ganz).",
+      "sources": [
+        { "name": "PubMed: Gautier et al., anatomy of the MFCA, JBJS Br 2000", "version": "2000", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gautier+anatomy+medial+femoral+circumflex+artery+surgical+implications", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-neck-shaft-angle",
+      "region": "hip",
+      "topics": ["anatomy", "biomechanics"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Normal adult femoral neck–shaft angle and anteversion",
+      "back": "Neck–shaft angle ≈ 125–135° (about 130°).\nFemoral anteversion ≈ 10–15° in adults (higher in young children).\n<120° = coxa vara; >135° = coxa valga.",
+      "sources": [
+        { "name": "PubMed search: femoral neck shaft angle anteversion normal values", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=femoral+neck+shaft+angle+anteversion+normal+values", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-ces-red-flags",
+      "region": "spine",
+      "topics": ["cauda equina syndrome"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Red flags for cauda equina syndrome",
+      "back": "• Bilateral sciatica\n• Saddle/perianal numbness\n• New bladder dysfunction (retention, hesitancy, loss of sensation)\n• Bowel dysfunction\n• Sexual dysfunction\n• Progressive or severe neurological deficit\n→ Emergency MRI.",
+      "sources": [
+        { "name": "GIRFT National Suspected Cauda Equina Syndrome Pathway", "version": "2023", "url": "https://gettingitrightfirsttime.co.uk/", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-tennis-elbow",
+      "region": "shoulder_elbow",
+      "topics": ["lateral epicondylitis"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Lateral epicondylitis (tennis elbow): main tendon involved",
+      "back": "Extensor carpi radialis brevis (ECRB) origin.\nAngiofibroblastic degeneration (Nirschl), not true inflammation.\nMost cases settle without surgery.",
+      "sources": [
+        { "name": "PubMed search: Nirschl lateral epicondylitis ECRB", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Nirschl+lateral+epicondylitis+extensor+carpi+radialis+brevis", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-bankart-hill-sachs",
+      "region": "shoulder_elbow",
+      "topics": ["shoulder instability"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Bankart lesion vs Hill–Sachs lesion",
+      "back": "Bankart: avulsion of the anteroinferior labrum/IGHL from the glenoid (bony Bankart if bone is attached).\nHill–Sachs: impaction defect of the posterosuperolateral humeral head.\nBoth follow anterior dislocation. Bone loss guides surgery (glenoid track concept).",
+      "sources": [
+        { "name": "PubMed search: Bankart Hill-Sachs glenoid track", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=glenoid+track+Hill-Sachs+Bankart", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-ain-palsy",
+      "region": "shoulder_elbow",
+      "topics": ["nerve injury", "supracondylar fracture"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Anterior interosseous nerve (AIN) palsy: how to test",
+      "back": "Ask for an 'OK' sign: patients with AIN palsy can't flex the thumb IP joint (FPL) and index DIP joint (FDP).\nThere is no sensory loss.\nIt's the most common nerve injury in extension-type paediatric supracondylar fractures.",
+      "sources": [
+        { "name": "PubMed search: anterior interosseous nerve palsy supracondylar fracture", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=anterior+interosseous+nerve+palsy+supracondylar+fracture+children", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-kanavel-signs",
+      "region": "hand_wrist",
+      "topics": ["flexor sheath infection"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Kanavel's signs (flexor tendon sheath infection)",
+      "back": "1 Fusiform swelling of the finger\n2 Finger held in slight flexion\n3 Tenderness along the flexor sheath\n4 Pain on passive extension (often the earliest and most sensitive)\n→ Usually needs urgent washout.",
+      "sources": [
+        { "name": "PubMed search: Kanavel signs pyogenic flexor tenosynovitis", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Kanavel+signs+pyogenic+flexor+tenosynovitis", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-compartment-delta-p",
+      "region": "trauma",
+      "topics": ["compartment syndrome"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Compartment syndrome: pressure threshold for fasciotomy",
+      "back": "ΔP = diastolic BP − compartment pressure.\nΔP < 30 mmHg supports the diagnosis (McQueen & Court-Brown).\nIt's a clinical diagnosis first; pain out of proportion and pain on passive stretch are early signs.",
+      "sources": [
+        { "name": "PubMed: McQueen & Court-Brown, compartment monitoring in tibial fractures, JBJS Br 1996", "version": "1996", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=McQueen+Court-Brown+compartment+monitoring+tibial+fractures+pressure+threshold", "lastChecked": null },
+        { "name": "BOA – BOAST: Compartment syndrome", "version": "check current version", "url": "https://www.boa.ac.uk/", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-mirels-score",
+      "region": "basic_science",
+      "topics": ["bone metastases", "pathological fracture"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Mirels score (impending pathological fracture)",
+      "back": "Four items scored 1–3: site, pain, lesion type, size.\nSite: upper limb 1, lower limb 2, peritrochanteric 3.\nPain: mild 1, moderate 2, functional 3.\nLesion: blastic 1, mixed 2, lytic 3.\nSize: <1/3 of the cortex 1, 1/3–2/3 2, >2/3 3.\nScore ≥9 → prophylactic fixation; 8 = judgement.",
+      "sources": [
+        { "name": "PubMed: Mirels, metastatic disease in long bones, Clin Orthop 1989", "version": "1989", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Mirels+metastatic+disease+long+bones+scoring+system+1989", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "fc-wolffs-law",
+      "region": "basic_science",
+      "topics": ["bone biology", "biomechanics"],
+      "status": "draft",
+      "deck": "core",
+      "front": "Wolff's law",
+      "back": "Bone remodels in response to the loads placed on it: more load → stronger bone, less load → resorption.\nIt explains stress shielding around stiff implants.\n(The mechanostat concept, Frost, adds strain thresholds.)",
+      "sources": [
+        { "name": "PubMed search: Wolff's law bone remodelling mechanostat", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Wolff%27s+law+bone+remodeling+mechanostat", "lastChecked": null }
+      ]
+    }
+  ]
+}

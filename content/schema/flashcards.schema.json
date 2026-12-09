@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "flashcards.schema.json",
+  "title": "Flashcards (spaced repetition)",
+  "type": "object",
+  "required": ["formatVersion", "items"],
+  "properties": {
+    "formatVersion": { "const": 1 },
+    "items": {
+      "type": "array",
+      "items": {
+        "allOf": [{ "$ref": "common.schema.json#/$defs/itemBase" }],
+        "required": ["deck", "front", "back"],
+        "properties": {
+          "deck": { "enum": ["core", "classifications"], "description": "'classifications' cards appear in the quick-fire Classifications deck." },
+          "front": { "type": "string", "minLength": 1 },
+          "back": { "type": "string", "minLength": 1, "description": "Use \\n for new lines." }
+        }
+      }
+    }
+  }
+}

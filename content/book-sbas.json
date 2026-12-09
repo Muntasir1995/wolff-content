@@ -1,0 +1,491 @@
+{
+  "formatVersion": 1,
+  "_about": "Original SBAs written for Wolff from facts covered in the user's revision books. No question, passage or image is copied from the books; each book is named as the source to check against. All DRAFT - verify.",
+  "items": [
+    {
+      "id": "bk-sba-trauma-open-timing",
+      "region": "trauma",
+      "topics": ["open fracture", "BOAST"],
+      "status": "draft",
+      "stem": "A farmer sustains an open tibial shaft fracture when a tractor rolls onto his leg in a muddy field. The wound is grossly contaminated with soil and manure. IV antibiotics were given in the ambulance. When should the first wound excision take place?",
+      "options": [
+        { "id": "A", "text": "Immediately" },
+        { "id": "B", "text": "Within 6 hours of injury" },
+        { "id": "C", "text": "Within 12 hours of injury" },
+        { "id": "D", "text": "Within 24 hours of injury" },
+        { "id": "E", "text": "On the next day's planned orthoplastic list" }
+      ],
+      "answer": "A",
+      "explanation": "UK guidance (BOAST, open fractures) sets three timings for excision: immediately for highly contaminated wounds (agricultural, aquatic or sewage contamination) or with vascular compromise; within 12 hours for other high-energy open fractures; within 24 hours for all other open fractures. Antibiotics should be given as soon as possible, ideally within an hour.",
+      "keyPoint": "Open fracture excision: highly contaminated → immediately; high-energy → within 12 h; others → within 24 h.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" },
+        { "name": "BOAST: Open fractures (British Orthopaedic Association)", "version": "2017", "url": "https://www.boa.ac.uk/standards-guidance/boasts.html", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "bk-sba-trauma-compartment-dp",
+      "region": "trauma",
+      "topics": ["compartment syndrome"],
+      "status": "draft",
+      "stem": "An intubated patient on ICU has a tense lower leg after tibial nailing. Blood pressure is 110/70 mmHg. The anterior compartment pressure measures 45 mmHg. What is the most appropriate next step?",
+      "options": [
+        { "id": "A", "text": "Repeat the measurement in 4 hours" },
+        { "id": "B", "text": "Elevate the leg above heart level and observe" },
+        { "id": "C", "text": "Urgent four-compartment fasciotomy" },
+        { "id": "D", "text": "Remove the nail" },
+        { "id": "E", "text": "Measure serum creatine kinase" }
+      ],
+      "answer": "C",
+      "explanation": "The pressure difference (ΔP) is diastolic pressure minus compartment pressure: 70 − 45 = 25 mmHg. A ΔP below 30 mmHg supports compartment syndrome, and in a patient who cannot report pain the measurement drives the decision. Treat with urgent fasciotomy of all four compartments. Elevating the limb reduces perfusion and is not appropriate.",
+      "keyPoint": "ΔP = diastolic − compartment pressure. ΔP < 30 mmHg → fasciotomy (all 4 leg compartments).",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" },
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-trauma-binder",
+      "region": "trauma",
+      "topics": ["pelvic fracture", "haemorrhage"],
+      "status": "draft",
+      "stem": "A motorcyclist is haemodynamically unstable with a suspected open-book pelvic injury. Where should the pelvic binder be centred?",
+      "options": [
+        { "id": "A", "text": "Over the iliac crests" },
+        { "id": "B", "text": "Over the anterior superior iliac spines" },
+        { "id": "C", "text": "Over the greater trochanters" },
+        { "id": "D", "text": "Over the lower lumbar spine" },
+        { "id": "E", "text": "Over the mid-thighs" }
+      ],
+      "answer": "C",
+      "explanation": "A binder works by closing the pelvic ring and reducing pelvic volume. It is centred over the greater trochanters (level with the symphysis). Placing it over the iliac crests is a common error that can widen the injury. Internally rotating and strapping the knees and ankles together helps.",
+      "keyPoint": "Pelvic binder: centre over the greater trochanters, not the iliac crests.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-trauma-atls-class",
+      "region": "trauma",
+      "topics": ["ATLS", "haemorrhagic shock"],
+      "status": "draft",
+      "stem": "A 70 kg adult after a high-speed crash has pulse 130, systolic BP 85 mmHg, respiratory rate 32 and is anxious and confused. Using the ATLS classification, which estimate of blood loss is most likely?",
+      "options": [
+        { "id": "A", "text": "Up to 15% (about 750 mL)" },
+        { "id": "B", "text": "15–30% (750–1500 mL)" },
+        { "id": "C", "text": "31–40% (1500–2000 mL)" },
+        { "id": "D", "text": "More than 40% (over 2000 mL)" },
+        { "id": "E", "text": "Cannot be estimated without a haemoglobin" }
+      ],
+      "answer": "C",
+      "explanation": "Class III haemorrhage (31–40%) is the first class in which systolic blood pressure falls, with a pulse above 120, raised respiratory rate and confusion. Class IV (over 40%) adds lethargy and a markedly reduced pressure. Haemoglobin is unreliable early.",
+      "keyPoint": "ATLS shock: blood pressure first falls in Class III (31–40% loss, 1.5–2 L).",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-trauma-fat-embolism",
+      "region": "trauma",
+      "topics": ["fat embolism"],
+      "status": "draft",
+      "stem": "Two days after a femoral shaft fracture, a 22-year-old becomes breathless and confused. Which finding is a major criterion for fat embolism syndrome (Gurd and Wilson)?",
+      "options": [
+        { "id": "A", "text": "Tachycardia above 110" },
+        { "id": "B", "text": "Fever above 38.5 °C" },
+        { "id": "C", "text": "Petechial rash over the axillae and conjunctivae" },
+        { "id": "D", "text": "Fat globules in the urine" },
+        { "id": "E", "text": "Falling haemoglobin" }
+      ],
+      "answer": "C",
+      "explanation": "The major criteria are a petechial rash (axillae, conjunctivae, upper body), respiratory insufficiency and cerebral involvement. Tachycardia, fever, fat in urine or sputum, anaemia, thrombocytopenia and retinal changes are minor criteria. Diagnosis needs one major plus four minor criteria. Early fixation of long-bone fractures reduces the risk.",
+      "keyPoint": "Fat embolism major criteria: petechial rash, respiratory failure, cerebral signs.",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-central-cord",
+      "region": "spine",
+      "topics": ["spinal cord injury"],
+      "status": "draft",
+      "stem": "A 74-year-old with cervical spondylosis falls forward and hits his forehead. He has weak hands with better leg power, and no fracture on CT. Which syndrome is most likely?",
+      "options": [
+        { "id": "A", "text": "Anterior cord syndrome" },
+        { "id": "B", "text": "Central cord syndrome" },
+        { "id": "C", "text": "Brown-Séquard syndrome" },
+        { "id": "D", "text": "Posterior cord syndrome" },
+        { "id": "E", "text": "Conus medullaris syndrome" }
+      ],
+      "answer": "B",
+      "explanation": "A hyperextension injury in a stenotic, spondylotic neck compresses the central cord. Arm fibres lie centrally in the corticospinal tract, so the upper limbs (especially the hands) are weaker than the legs. It is the most common incomplete cord syndrome and has a fair prognosis, with legs and bladder recovering before hand function.",
+      "keyPoint": "Elderly + hyperextension + arms weaker than legs = central cord syndrome.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" },
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-odontoid",
+      "region": "spine",
+      "topics": ["odontoid fracture", "classification"],
+      "status": "draft",
+      "stem": "Which odontoid (dens) fracture type in the Anderson and D'Alonzo classification has the highest rate of non-union?",
+      "options": [
+        { "id": "A", "text": "Type I – tip avulsion" },
+        { "id": "B", "text": "Type II – through the base of the dens" },
+        { "id": "C", "text": "Type III – extending into the C2 body" },
+        { "id": "D", "text": "All types have a similar rate" },
+        { "id": "E", "text": "Non-union depends only on age, not type" }
+      ],
+      "answer": "B",
+      "explanation": "Type II fractures run through the waist/base of the dens, a watershed area with a small contact surface and poor blood supply. Non-union is common, especially with displacement over 5 mm, posterior displacement, age over 50 and smoking. Type III fractures enter the cancellous body of C2 and usually heal in an orthosis.",
+      "keyPoint": "Odontoid type II (base of dens) has the highest non-union rate.",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-canadian",
+      "region": "spine",
+      "topics": ["cervical spine clearance"],
+      "status": "draft",
+      "stem": "Under the Canadian C-spine rule, which finding alone makes the patient 'high risk', so that imaging is needed without assessing neck rotation?",
+      "options": [
+        { "id": "A", "text": "Age 50" },
+        { "id": "B", "text": "Simple rear-end collision" },
+        { "id": "C", "text": "Delayed onset of neck pain" },
+        { "id": "D", "text": "Paraesthesia in the hands" },
+        { "id": "E", "text": "Ambulant at the scene" }
+      ],
+      "answer": "D",
+      "explanation": "The high-risk factors are age 65 or over, a dangerous mechanism (for example a fall from over 1 m or 5 stairs, axial load, high-speed or rollover collision) and paraesthesia in the extremities. A simple rear-end collision, sitting or walking at any time and delayed pain are low-risk factors that allow a range-of-movement check.",
+      "keyPoint": "Canadian C-spine high risk: age ≥65, dangerous mechanism, limb paraesthesia → image.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-hip-subtroch",
+      "region": "hip",
+      "topics": ["hip fracture", "NICE"],
+      "status": "draft",
+      "stem": "An 84-year-old has a subtrochanteric femoral fracture after a fall at home. According to NICE hip fracture guidance, what is the recommended fixation?",
+      "options": [
+        { "id": "A", "text": "Sliding hip screw" },
+        { "id": "B", "text": "Intramedullary nail" },
+        { "id": "C", "text": "Dynamic condylar screw" },
+        { "id": "D", "text": "Proximal femoral locking plate" },
+        { "id": "E", "text": "Cemented long-stem hemiarthroplasty" }
+      ],
+      "answer": "B",
+      "explanation": "NICE advises intramedullary nails for subtrochanteric fractures, and sliding hip screws (rather than nails) for trochanteric fractures above and including the lesser trochanter (AO A1/A2). A sliding hip screw lacks a lateral buttress for subtrochanteric and reverse-oblique patterns.",
+      "keyPoint": "NICE: subtrochanteric → IM nail; stable trochanteric (A1/A2) → sliding hip screw.",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" },
+        { "name": "NICE CG124 Hip fracture: management", "version": "2011, updated 2023", "url": "https://www.nice.org.uk/guidance/cg124", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "bk-sba-hip-kl-nerve",
+      "region": "hip",
+      "topics": ["surgical approach", "nerve injury"],
+      "status": "draft",
+      "stem": "During a Kocher–Langenbeck (posterior) approach for an acetabular fracture, which nerve is most at risk?",
+      "options": [
+        { "id": "A", "text": "Femoral nerve" },
+        { "id": "B", "text": "Obturator nerve" },
+        { "id": "C", "text": "Sciatic nerve" },
+        { "id": "D", "text": "Lateral cutaneous nerve of the thigh" },
+        { "id": "E", "text": "Pudendal nerve" }
+      ],
+      "answer": "C",
+      "explanation": "The sciatic nerve (mainly its peroneal division) lies on the short external rotators. Protect it by dividing piriformis and obturator internus away from their insertion and using them to shield the nerve, and by keeping the hip extended and the knee flexed to slacken it. The superior gluteal neurovascular bundle at the greater notch is also at risk.",
+      "keyPoint": "Posterior hip/Kocher–Langenbeck approach: protect the sciatic nerve (hip extended, knee flexed).",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-knee-schatzker-vi",
+      "region": "knee",
+      "topics": ["tibial plateau fracture", "classification"],
+      "status": "draft",
+      "stem": "A CT scan shows a tibial plateau fracture involving both condyles with a fracture line separating the metaphysis from the diaphysis. Which Schatzker type is this?",
+      "options": [
+        { "id": "A", "text": "Type II" },
+        { "id": "B", "text": "Type III" },
+        { "id": "C", "text": "Type IV" },
+        { "id": "D", "text": "Type V" },
+        { "id": "E", "text": "Type VI" }
+      ],
+      "answer": "E",
+      "explanation": "Type V is bicondylar with the metaphysis still attached to the shaft. Type VI adds metaphyseal–diaphyseal dissociation (AO C3 equivalent). These high-energy injuries carry high rates of compartment syndrome and soft-tissue problems, so staged care with a spanning external fixator is common.",
+      "keyPoint": "Schatzker VI = bicondylar + metaphyseal–diaphyseal dissociation; watch compartments.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-knee-segond",
+      "region": "knee",
+      "topics": ["ACL", "radiograph signs"],
+      "status": "draft",
+      "stem": "A footballer twists his knee and has a small avulsion fragment off the lateral tibial plateau on the AP radiograph. Which injury is this most strongly associated with?",
+      "options": [
+        { "id": "A", "text": "Posterior cruciate ligament tear" },
+        { "id": "B", "text": "Anterior cruciate ligament tear" },
+        { "id": "C", "text": "Medial collateral ligament tear" },
+        { "id": "D", "text": "Patellar dislocation" },
+        { "id": "E", "text": "Quadriceps tendon rupture" }
+      ],
+      "answer": "B",
+      "explanation": "A Segond fracture is an avulsion of the lateral capsule (anterolateral complex) from the lateral tibial plateau, caused by internal rotation and varus. It is strongly associated with ACL rupture (most cases) and meniscal tears. A reverse Segond (medial) suggests a PCL injury.",
+      "keyPoint": "Segond fracture (lateral tibial avulsion) → think ACL tear.",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-fa-hawkins-sign",
+      "region": "foot_ankle",
+      "topics": ["talus fracture", "avascular necrosis"],
+      "status": "draft",
+      "stem": "Eight weeks after fixation of a displaced talar neck fracture, the AP ankle radiograph shows a thin band of lucency under the talar dome. What does this indicate?",
+      "options": [
+        { "id": "A", "text": "Established avascular necrosis" },
+        { "id": "B", "text": "Infection" },
+        { "id": "C", "text": "Revascularisation of the talar body" },
+        { "id": "D", "text": "Loss of fixation" },
+        { "id": "E", "text": "Disuse osteoporosis of no prognostic value" }
+      ],
+      "answer": "C",
+      "explanation": "Hawkins sign is subchondral lucency of the talar dome at 6–8 weeks. It means blood flow is intact and bone is being resorbed, so avascular necrosis is unlikely. Its absence does not prove AVN will happen. A dense, sclerotic dome instead suggests AVN.",
+      "keyPoint": "Hawkins sign (subchondral lucency at 6–8 weeks) = talus revascularised, AVN unlikely.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-fa-lisfranc",
+      "region": "foot_ankle",
+      "topics": ["Lisfranc injury", "midfoot"],
+      "status": "draft",
+      "stem": "Where does the Lisfranc ligament run?",
+      "options": [
+        { "id": "A", "text": "From the intermediate cuneiform to the base of the first metatarsal" },
+        { "id": "B", "text": "From the medial cuneiform to the base of the second metatarsal" },
+        { "id": "C", "text": "Between the bases of the first and second metatarsals" },
+        { "id": "D", "text": "From the cuboid to the base of the fifth metatarsal" },
+        { "id": "E", "text": "From the navicular to the medial cuneiform" }
+      ],
+      "answer": "B",
+      "explanation": "The Lisfranc ligament is a strong plantar-oblique ligament from the lateral side of the medial cuneiform to the base of the second metatarsal. There is no transverse ligament between the first and second metatarsal bases, so this is the key stabiliser. A 'fleck sign' (avulsion in the first web space) suggests injury; weight-bearing films reveal subtle cases.",
+      "keyPoint": "Lisfranc ligament: medial cuneiform → base of 2nd metatarsal. Look for the fleck sign.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-fa-maisonneuve",
+      "region": "foot_ankle",
+      "topics": ["ankle fracture", "syndesmosis"],
+      "status": "draft",
+      "stem": "A patient has medial ankle tenderness and a widened medial clear space. The ankle films show no fibular fracture at the ankle. What is the most important next investigation?",
+      "options": [
+        { "id": "A", "text": "MRI of the ankle" },
+        { "id": "B", "text": "Full-length radiograph of the tibia and fibula" },
+        { "id": "C", "text": "CT of the hindfoot" },
+        { "id": "D", "text": "Ultrasound of the Achilles tendon" },
+        { "id": "E", "text": "Repeat ankle films in 2 weeks" }
+      ],
+      "answer": "B",
+      "explanation": "A medial injury with talar shift and no fibular fracture at the ankle should prompt a search for a proximal fibular fracture (Maisonneuve injury). This means the syndesmosis and interosseous membrane are disrupted, and it usually needs syndesmotic stabilisation. Examine and image the whole fibula.",
+      "keyPoint": "Medial ankle injury without a distal fibular fracture → image the whole fibula (Maisonneuve).",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-hw-scaphoid-blood",
+      "region": "hand_wrist",
+      "topics": ["scaphoid fracture", "avascular necrosis"],
+      "status": "draft",
+      "stem": "Why is the proximal pole of the scaphoid at particular risk of avascular necrosis after a waist fracture?",
+      "options": [
+        { "id": "A", "text": "It is supplied only by the ulnar artery" },
+        { "id": "B", "text": "Its blood supply enters distally and flows retrograde" },
+        { "id": "C", "text": "It has no cartilage cover" },
+        { "id": "D", "text": "It is supplied by the anterior interosseous artery alone" },
+        { "id": "E", "text": "It is compressed by the lunate" }
+      ],
+      "answer": "B",
+      "explanation": "About 70–80% of the scaphoid is supplied by dorsal branches of the radial artery entering at the dorsal ridge near the waist, with the distal pole also fed by volar branches. Blood reaches the proximal pole in a retrograde direction, so a waist or proximal fracture can cut it off. The more proximal the fracture, the higher the risk.",
+      "keyPoint": "Scaphoid blood supply is retrograde (dorsal ridge, radial artery) → proximal pole AVN.",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-hw-radius-tilt",
+      "region": "hand_wrist",
+      "topics": ["distal radius fracture", "radiograph"],
+      "status": "draft",
+      "stem": "Which value is closest to the normal volar (palmar) tilt of the distal radius on a lateral radiograph?",
+      "options": [
+        { "id": "A", "text": "0°" },
+        { "id": "B", "text": "11°" },
+        { "id": "C", "text": "22°" },
+        { "id": "D", "text": "30°" },
+        { "id": "E", "text": "45°" }
+      ],
+      "answer": "B",
+      "explanation": "Typical normal values are volar tilt about 11°, radial inclination about 22° and radial height about 11 mm. Ulnar variance is usually neutral. These baselines help you judge whether a reduction is acceptable.",
+      "keyPoint": "Distal radius norms: volar tilt ~11°, radial inclination ~22°, radial height ~11 mm.",
+      "sources": [
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-bs-screw-core",
+      "region": "basic_science",
+      "topics": ["biomechanics", "screws"],
+      "status": "draft",
+      "stem": "Which screw feature mainly determines its resistance to bending and shear failure?",
+      "options": [
+        { "id": "A", "text": "Outer (major) diameter" },
+        { "id": "B", "text": "Core (root) diameter" },
+        { "id": "C", "text": "Thread pitch" },
+        { "id": "D", "text": "Head diameter" },
+        { "id": "E", "text": "Self-tapping tip" }
+      ],
+      "answer": "B",
+      "explanation": "Bending and torsional strength depend on the core diameter (stiffness rises with the radius to the fourth power). Pull-out strength depends on how much bone the thread engages: a larger outer diameter, a longer length of engagement, a finer pitch and denser bone all help.",
+      "keyPoint": "Screw strength ← core diameter; pull-out ← outer diameter, thread engagement, bone quality.",
+      "sources": [
+        { "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-bs-working-length",
+      "region": "basic_science",
+      "topics": ["biomechanics", "plating"],
+      "status": "draft",
+      "stem": "You are bridge-plating a comminuted femoral fracture with a locking plate and want to encourage callus. What change makes the construct less stiff?",
+      "options": [
+        { "id": "A", "text": "Put screws in every hole either side of the fracture" },
+        { "id": "B", "text": "Leave the holes nearest the fracture empty" },
+        { "id": "C", "text": "Use a shorter plate" },
+        { "id": "D", "text": "Bring the plate flush onto bone" },
+        { "id": "E", "text": "Use bicortical screws next to the fracture" }
+      ],
+      "answer": "B",
+      "explanation": "Working length is the distance between the screws nearest the fracture on either side. Increasing it (leaving holes empty next to the fracture) lets the plate bend over a longer span, which lowers stiffness and spreads strain to allow secondary healing. Too short a working length concentrates strain and can cause plate fatigue failure.",
+      "keyPoint": "Longer working length (skip screws near the fracture) → more flexible bridge construct.",
+      "sources": [
+        { "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" },
+        { "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-bs-nail-r4",
+      "region": "basic_science",
+      "topics": ["biomechanics", "intramedullary nail"],
+      "status": "draft",
+      "stem": "If the radius of a solid intramedullary rod is doubled, how does its bending stiffness change?",
+      "options": [
+        { "id": "A", "text": "It doubles" },
+        { "id": "B", "text": "It increases 4 times" },
+        { "id": "C", "text": "It increases 8 times" },
+        { "id": "D", "text": "It increases 16 times" },
+        { "id": "E", "text": "It is unchanged" }
+      ],
+      "answer": "D",
+      "explanation": "Bending stiffness depends on the area moment of inertia, which for a solid cylinder rises with the radius to the fourth power (2⁴ = 16). A slotted or cannulated nail is weaker, especially in torsion, because the slot greatly reduces torsional rigidity.",
+      "keyPoint": "Rod stiffness ∝ r⁴: double the radius → 16× stiffer. A slot greatly reduces torsional stiffness.",
+      "sources": [
+        { "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-bs-particle-size",
+      "region": "basic_science",
+      "topics": ["wear", "osteolysis"],
+      "status": "draft",
+      "stem": "Which size of polyethylene wear particle is most likely to cause periprosthetic osteolysis?",
+      "options": [
+        { "id": "A", "text": "Under 0.01 µm" },
+        { "id": "B", "text": "0.1–1 µm" },
+        { "id": "C", "text": "10–50 µm" },
+        { "id": "D", "text": "100–500 µm" },
+        { "id": "E", "text": "Over 1 mm" }
+      ],
+      "answer": "B",
+      "explanation": "Sub-micron particles (roughly 0.1–1 µm) are small enough to be taken up by macrophages. These release cytokines (TNF-α, IL-1, IL-6) and RANKL, which activate osteoclasts and cause bone resorption and aseptic loosening. Much larger particles cannot be phagocytosed.",
+      "keyPoint": "Osteolysis is driven by sub-micron (0.1–1 µm) particles phagocytosed by macrophages.",
+      "sources": [
+        { "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-bs-lubrication",
+      "region": "basic_science",
+      "topics": ["tribology", "lubrication"],
+      "status": "draft",
+      "stem": "In a healthy synovial joint under load during walking, which type of lubrication predominates?",
+      "options": [
+        { "id": "A", "text": "Boundary lubrication only" },
+        { "id": "B", "text": "Hydrodynamic lubrication" },
+        { "id": "C", "text": "Elastohydrodynamic lubrication" },
+        { "id": "D", "text": "Dry friction" },
+        { "id": "E", "text": "Squeeze-film lubrication only at rest" }
+      ],
+      "answer": "C",
+      "explanation": "Cartilage deforms under load, which enlarges the contact area and traps a fluid film between the surfaces: elastohydrodynamic lubrication. Boundary lubrication (by lubricin binding to the surface) acts when the film is very thin, such as at the start of motion. Weeping and boosted lubrication are less important contributors.",
+      "keyPoint": "Native joints: mainly elastohydrodynamic lubrication; boundary (lubricin) when the film is thin.",
+      "sources": [
+        { "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-paeds-kocher",
+      "region": "paediatrics",
+      "topics": ["septic arthritis", "irritable hip"],
+      "status": "draft",
+      "stem": "A 6-year-old won't bear weight, has a temperature of 39 °C, ESR 55 mm/h and WBC 15 × 10⁹/L. Using the Kocher criteria, what is the predicted probability of septic arthritis?",
+      "options": [
+        { "id": "A", "text": "About 3%" },
+        { "id": "B", "text": "About 40%" },
+        { "id": "C", "text": "About 73%" },
+        { "id": "D", "text": "About 93%" },
+        { "id": "E", "text": "About 99%" }
+      ],
+      "answer": "E",
+      "explanation": "The four Kocher criteria are fever above 38.5 °C, inability to bear weight, ESR above 40 mm/h and WBC above 12 × 10⁹/L. In the original 1999 study the predicted probability was about 3% with one criterion, 40% with two, 93% with three and 99% with all four. CRP above 20 mg/L was later added as a further predictor (Caird).",
+      "keyPoint": "Kocher: fever >38.5, non-weight-bearing, ESR >40, WBC >12. All 4 → ~99% septic arthritis.",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    },
+    {
+      "id": "bk-sba-paeds-graf",
+      "region": "paediatrics",
+      "topics": ["DDH", "ultrasound"],
+      "status": "draft",
+      "stem": "On a Graf hip ultrasound of a 3-week-old, what alpha angle is the threshold for a normal, mature hip (Graf type I)?",
+      "options": [
+        { "id": "A", "text": "30° or more" },
+        { "id": "B", "text": "43° or more" },
+        { "id": "C", "text": "50° or more" },
+        { "id": "D", "text": "60° or more" },
+        { "id": "E", "text": "77° or more" }
+      ],
+      "answer": "D",
+      "explanation": "The alpha angle measures the bony roof of the acetabulum. Type I is 60° or more (mature). Type II is 50–59° (physiologically immature before 3 months, otherwise dysplastic). Types IIc (critical) and D (decentring) are 43–49°, told apart by the beta angle, and types III and IV are below 43° with a displaced head. The beta angle describes the cartilage roof.",
+      "keyPoint": "Graf alpha angle: ≥60° normal (type I); 50–59° type II; <43° = types III/IV.",
+      "sources": [
+        { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
+      ]
+    }
+  ]
+}

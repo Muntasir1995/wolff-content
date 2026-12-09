@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "papers.schema.json",
+  "title": "Key papers",
+  "type": "object",
+  "required": ["formatVersion", "items"],
+  "properties": {
+    "formatVersion": { "const": 1 },
+    "items": {
+      "type": "array",
+      "items": {
+        "allOf": [{ "$ref": "common.schema.json#/$defs/itemBase" }],
+        "required": ["trialName", "year", "design", "mainFinding", "whyItMatters"],
+        "properties": {
+          "trialName": { "type": "string", "minLength": 1 },
+          "year": { "type": "integer", "minimum": 1800, "maximum": 2100 },
+          "journal": { "type": "string", "minLength": 1, "description": "Optional" },
+          "design": { "type": "string", "minLength": 1, "description": "e.g. 'Multicentre RCT'" },
+          "n": { "type": "integer", "minimum": 1, "description": "Number of participants (optional)" },
+          "vivaLine": { "type": "string", "description": "Optional one-liner to say in the viva" },
+          "mainFinding": { "type": "string", "minLength": 1 },
+          "whyItMatters": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 3,
+            "items": { "type": "string", "minLength": 1 },
+            "description": "Up to 3 short lines: why it matters for the exam. Your own words."
+          }
+        }
+      }
+    }
+  }
+}

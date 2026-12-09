@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Shared definitions used by every content file",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Stable, unique ID (lowercase, digits, hyphens). NEVER change an ID once used: progress is stored against it."
+    },
+    "region": {
+      "enum": ["hip", "knee", "foot_ankle", "spine", "shoulder_elbow", "hand_wrist", "paediatrics", "trauma", "basic_science"]
+    },
+    "status": {
+      "enum": ["draft", "verified"],
+      "description": "'draft' shows a 'DRAFT - verify' badge in the app. Change to 'verified' after you have checked the item."
+    },
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "source": {
+      "type": "object",
+      "required": ["name", "version", "url", "lastChecked"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "description": "e.g. 'NICE CG124 Hip fracture'" },
+        "version": { "type": "string", "minLength": 1, "description": "Version or year, e.g. '2023 update'" },
+        "url": { "type": "string", "pattern": "^(https://.*)?$", "description": "https link, or empty for a book" },
+        "lastChecked": {
+          "oneOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }],
+          "description": "Date YOU last checked the source (YYYY-MM-DD). null = never checked. Older than 12 months shows 'Review due'."
+        }
+      }
+    },
+    "image": {
+      "type": "object",
+      "required": ["file", "alt"],
+      "additionalProperties": false,
+      "properties": {
+        "file": { "type": "string", "pattern": "^[a-z0-9_\\-]+\\.(png|jpg|jpeg|webp)$", "description": "File name inside content/images/" },
+        "alt": { "type": "string", "minLength": 1, "description": "Short description of the image" },
+        "credit": { "type": "string", "description": "Who made it / licence. Use only your own or openly licensed images." }
+      }
+    },
+    "itemBase": {
+      "type": "object",
+      "required": ["id", "region", "topics", "status", "sources"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "region": { "$ref": "#/$defs/region" },
+        "topics": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+        "status": { "$ref": "#/$defs/status" },
+        "sources": { "type": "array", "items": { "$ref": "#/$defs/source" }, "minItems": 1 },
+        "image": { "$ref": "#/$defs/image" },
+        "paperIds": { "type": "array", "items": { "$ref": "#/$defs/id" }, "description": "IDs from papers.json" }
+      }
+    }
+  }
+}

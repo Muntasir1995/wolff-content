@@ -1,0 +1,186 @@
+{
+  "formatVersion": 1,
+  "_about": "Original flashcards written for Wolff from facts covered in the user's revision books (my own wording, no copied text or images). All DRAFT - verify.",
+  "items": [
+    {
+      "id": "bk-fc-delta-p", "region": "trauma", "topics": ["compartment syndrome"], "status": "draft", "deck": "core",
+      "front": "Compartment syndrome: what is ΔP and the threshold for fasciotomy?",
+      "back": "ΔP = diastolic BP − compartment pressure.\nΔP < 30 mmHg → fasciotomy.\nMost useful when the patient can't report pain (sedated, children, nerve block).",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-boast-open-timing", "region": "trauma", "topics": ["open fracture", "BOAST"], "status": "draft", "deck": "core",
+      "front": "Open fractures (BOAST): when should wound excision happen?",
+      "back": "Immediately – highly contaminated (farm, water, sewage) or vascular injury\nWithin 12 h – other high-energy open fractures\nWithin 24 h – all other open fractures\nAntibiotics as soon as possible, ideally within 1 h.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-class-tscherne", "region": "trauma", "topics": ["soft tissue injury", "classification"], "status": "draft", "deck": "classifications",
+      "front": "Tscherne classification (closed fracture soft-tissue injury)",
+      "back": "C0 – minimal soft-tissue damage, indirect injury\nC1 – superficial abrasion or contusion from within\nC2 – deep contaminated abrasion, local muscle/skin contusion, impending compartment syndrome\nC3 – extensive crush, degloving, compartment syndrome or vascular injury",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-gurd", "region": "trauma", "topics": ["fat embolism"], "status": "draft", "deck": "core",
+      "front": "Fat embolism syndrome – Gurd and Wilson major criteria",
+      "back": "1. Petechial rash (axillae, conjunctivae)\n2. Respiratory insufficiency\n3. Cerebral involvement (confusion, drowsiness)\nDiagnosis: 1 major + 4 minor (fever, tachycardia, retinal changes, jaundice, renal signs, anaemia, low platelets, high ESR, fat macroglobulinaemia).",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-atls-shock", "region": "trauma", "topics": ["ATLS", "haemorrhagic shock"], "status": "draft", "deck": "core",
+      "front": "ATLS haemorrhage classes (blood loss %)",
+      "back": "I – up to 15%: near-normal signs\nII – 15–30%: tachycardia, narrow pulse pressure\nIII – 31–40%: systolic BP falls, HR >120, confused\nIV – over 40%: lethargic, marked hypotension\nBP falling = at least Class III.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-binder", "region": "trauma", "topics": ["pelvic fracture"], "status": "draft", "deck": "core",
+      "front": "Pelvic binder: where does it go?",
+      "back": "Centred over the greater trochanters (symphysis level), not the iliac crests.\nAlso tie knees and ankles together in internal rotation.\nAvoid prolonged use: pressure sores.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-class-anderson-dalonzo", "region": "spine", "topics": ["odontoid fracture", "classification"], "status": "draft", "deck": "classifications",
+      "front": "Anderson and D'Alonzo classification (odontoid fractures)",
+      "back": "I – avulsion of the tip (alar ligament); stable\nII – base/waist of the dens; highest non-union\nIII – extends into the C2 body; usually heals in an orthosis",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-cord-syndromes", "region": "spine", "topics": ["spinal cord injury"], "status": "draft", "deck": "core",
+      "front": "Incomplete cord syndromes – pattern and prognosis",
+      "back": "Central – arms worse than legs (elderly, hyperextension); fair\nAnterior – motor, pain and temperature lost; proprioception kept; worst\nBrown-Séquard – same-side motor/proprioception, opposite-side pain/temperature; best\nPosterior – proprioception lost only; rare",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-class-asia", "region": "spine", "topics": ["spinal cord injury", "classification"], "status": "draft", "deck": "classifications",
+      "front": "ASIA Impairment Scale (A–E)",
+      "back": "A – complete: no motor or sensory function in S4–S5\nB – sensory incomplete: sensation but no motor below the level\nC – motor incomplete: most key muscles below the level < grade 3\nD – motor incomplete: most key muscles ≥ grade 3\nE – normal",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-denis", "region": "spine", "topics": ["thoracolumbar fracture", "classification"], "status": "draft", "deck": "classifications",
+      "front": "Denis three-column model of the spine",
+      "back": "Anterior – ALL + front 2/3 of body and disc\nMiddle – back 1/3 of body and disc + PLL\nPosterior – pedicles, facets, laminae, posterior ligament complex\nTwo or more columns disrupted (classically incl. the middle column) = unstable.",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-canadian-cspine", "region": "spine", "topics": ["cervical spine clearance"], "status": "draft", "deck": "core",
+      "front": "Canadian C-spine rule – high-risk factors (image straight away)",
+      "back": "• Age 65 or over\n• Dangerous mechanism (fall >1 m / 5 stairs, axial load, high-speed or rollover crash, bike collision)\n• Paraesthesia in the extremities",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-nice-trochanteric", "region": "hip", "topics": ["hip fracture", "NICE"], "status": "draft", "deck": "core",
+      "front": "NICE: implant for trochanteric vs subtrochanteric hip fractures",
+      "back": "Trochanteric fractures above and including the lesser trochanter (AO A1/A2) → sliding hip screw\nSubtrochanteric → intramedullary nail\n(Reverse oblique/A3 patterns also suit a nail.)",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-tip-apex", "region": "hip", "topics": ["hip fracture", "sliding hip screw"], "status": "draft", "deck": "core",
+      "front": "Tip–apex distance (Baumgaertner): what is it and the target?",
+      "back": "Sum of the distances from the lag-screw tip to the apex of the femoral head on AP and lateral views (corrected for magnification).\nKeep it under 25 mm: cut-out risk rises sharply above this.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-segond", "region": "knee", "topics": ["ACL", "radiograph signs"], "status": "draft", "deck": "core",
+      "front": "Segond fracture – what is it and what does it mean?",
+      "back": "Avulsion of the lateral capsule/anterolateral complex from the lateral tibial plateau (internal rotation + varus).\nStrongly suggests an ACL tear; check the menisci.\nReverse Segond (medial) → think PCL.",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-class-hawkins", "region": "foot_ankle", "topics": ["talus fracture", "classification"], "status": "draft", "deck": "classifications",
+      "front": "Hawkins classification (talar neck fractures)",
+      "back": "I – undisplaced\nII – subtalar joint subluxed/dislocated\nIII – subtalar + ankle joints dislocated (body extruded)\nIV – also talonavicular dislocation (Canale and Kelly)\nAVN risk rises with each type.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-hawkins-sign", "region": "foot_ankle", "topics": ["talus fracture", "avascular necrosis"], "status": "draft", "deck": "core",
+      "front": "Hawkins sign",
+      "back": "Subchondral lucency under the talar dome at 6–8 weeks.\nMeans blood supply is intact → AVN unlikely.\nIts absence does not prove AVN.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-lisfranc", "region": "foot_ankle", "topics": ["Lisfranc injury"], "status": "draft", "deck": "core",
+      "front": "Lisfranc injury – the key anatomy and signs",
+      "back": "Lisfranc ligament: medial cuneiform → base of 2nd metatarsal (no ligament between MT1 and MT2 bases).\nSigns: plantar bruising, fleck sign, step at 2nd TMT joint.\nGet weight-bearing films if in doubt.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-class-sanders", "region": "foot_ankle", "topics": ["calcaneus fracture", "classification"], "status": "draft", "deck": "classifications",
+      "front": "Sanders classification (intra-articular calcaneal fractures)",
+      "back": "Based on coronal CT through the widest part of the posterior facet.\nI – undisplaced (<2 mm), any number of lines\nII – two parts\nIII – three parts\nIV – four or more parts (comminuted)\nWorse type → worse outcome.",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-maisonneuve", "region": "foot_ankle", "topics": ["ankle fracture", "syndesmosis"], "status": "draft", "deck": "core",
+      "front": "Maisonneuve injury",
+      "back": "Proximal fibular fracture + medial ankle injury (deltoid or malleolus) + syndesmosis/interosseous membrane disruption.\nPress on the whole fibula in every ankle injury.\nUsually needs syndesmotic fixation.",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-scaphoid-supply", "region": "hand_wrist", "topics": ["scaphoid fracture"], "status": "draft", "deck": "core",
+      "front": "Scaphoid blood supply",
+      "back": "Mainly dorsal branches of the radial artery entering at the dorsal ridge (~70–80%), flowing retrograde to the proximal pole.\nDistal pole also fed by volar branches.\nProximal fractures → highest AVN and non-union risk.",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-radius-norms", "region": "hand_wrist", "topics": ["distal radius fracture"], "status": "draft", "deck": "core",
+      "front": "Normal distal radius radiograph values",
+      "back": "Volar tilt ~11°\nRadial inclination ~22°\nRadial height ~11 mm\nUlnar variance ~neutral",
+      "sources": [{ "name": "Trauma for the FRCS (Tr + Orth) Examination – Trompeter & Elliott (OUP)", "version": "1st ed., 2016", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-carpal-tunnel-pressure", "region": "hand_wrist", "topics": ["carpal tunnel syndrome"], "status": "draft", "deck": "core",
+      "front": "Carpal tunnel pressure: normal vs wrist extended",
+      "back": "About 2.5 mmHg with the wrist neutral; about 30 mmHg in full extension (much higher in CTS).\nThis is why night splints hold the wrist in neutral.",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-screw-diameters", "region": "basic_science", "topics": ["biomechanics", "screws"], "status": "draft", "deck": "core",
+      "front": "Screw: what does the core diameter decide, and what decides pull-out?",
+      "back": "Core (root) diameter → bending and torsional strength (∝ r⁴)\nPull-out → outer diameter, length of thread engagement, thread density/pitch and bone quality\nHA-coated pins improve pull-out.",
+      "sources": [{ "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-working-length", "region": "basic_science", "topics": ["biomechanics", "plating"], "status": "draft", "deck": "core",
+      "front": "Plate working length",
+      "back": "Distance between the screws closest to the fracture on each side.\nLonger → more flexible, strain spread out (bridge plating, callus).\nToo short and too stiff → strain concentrates, delayed union, plate fatigue.",
+      "sources": [{ "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-wear-modes", "region": "basic_science", "topics": ["wear", "tribology"], "status": "draft", "deck": "core",
+      "front": "Four mechanisms of wear",
+      "back": "Abrasive – hard surface ploughs a softer one\nAdhesive – surfaces bond and material is pulled off\nThird-body – loose particles (cement, bone, metal) between surfaces\nFatigue – repeated loading cracks the subsurface (e.g. thin polyethylene)",
+      "sources": [{ "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-osteolysis", "region": "basic_science", "topics": ["wear", "osteolysis"], "status": "draft", "deck": "core",
+      "front": "How do wear particles cause osteolysis?",
+      "back": "Sub-micron particles (0.1–1 µm) → phagocytosed by macrophages → TNF-α, IL-1, IL-6, RANKL → osteoclast activation → bone resorption → aseptic loosening.",
+      "sources": [{ "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-lubrication", "region": "basic_science", "topics": ["tribology", "lubrication"], "status": "draft", "deck": "core",
+      "front": "Types of lubrication in joints",
+      "back": "Boundary – lubricin coats surfaces (low speed, start-up)\nFluid film: hydrodynamic, elastohydrodynamic (main mode in native joints), squeeze film\nWeeping and boosted – minor contributors\nSommerfeld number links film thickness to viscosity, speed and load.",
+      "sources": [{ "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-viscoelastic", "region": "basic_science", "topics": ["biomechanics", "viscoelasticity"], "status": "draft", "deck": "core",
+      "front": "Viscoelastic behaviour: creep, stress relaxation, hysteresis",
+      "back": "Creep – deformation increases under a constant load\nStress relaxation – stress falls at a constant strain\nHysteresis – loading and unloading curves differ; energy lost as heat\nAll are time-dependent (rate-dependent stiffness).",
+      "sources": [{ "name": "Revision Notes for the FRCS (Tr & Orth) – J Phadnis", "version": "2014", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-kocher", "region": "paediatrics", "topics": ["septic arthritis"], "status": "draft", "deck": "core",
+      "front": "Kocher criteria and predicted probability of septic arthritis",
+      "back": "Fever >38.5 °C · Non-weight-bearing · ESR >40 · WBC >12 × 10⁹/L\n1 → ~3%\n2 → ~40%\n3 → ~93%\n4 → ~99%\n(CRP >20 mg/L added later by Caird.)",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-class-graf", "region": "paediatrics", "topics": ["DDH", "ultrasound", "classification"], "status": "draft", "deck": "classifications",
+      "front": "Graf classification (infant hip ultrasound, alpha angle)",
+      "back": "I – ≥60°: mature\nII – 50–59°: immature (<3 months) or dysplastic\nIIc / D – 43–49° (D = decentring)\nIII / IV – <43°: head displaced (IV = labrum pushed down)",
+      "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    }
+  ]
+}

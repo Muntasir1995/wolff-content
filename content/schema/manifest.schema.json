@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "manifest.schema.json",
+  "title": "Content manifest (lists the content files and their version)",
+  "type": "object",
+  "required": ["formatVersion", "contentVersion", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "formatVersion": { "const": 1, "description": "Version of THIS file format. Only the app developer changes it." },
+    "contentVersion": { "type": "string", "minLength": 1, "description": "Your own label; change it every time you publish new content, e.g. '2026-12-08a'." },
+    "files": {
+      "type": "object",
+      "required": ["sbas", "flashcards", "papers", "legends"],
+      "additionalProperties": false,
+      "properties": {
+        "sbas": { "type": "string" },
+        "flashcards": { "type": "string" },
+        "moreSbas": { "type": "array", "items": { "type": "string" }, "description": "Optional extra SBA files, e.g. book-sbas.json" },
+        "moreFlashcards": { "type": "array", "items": { "type": "string" }, "description": "Optional extra flashcard files, e.g. guide-cards.json imported from your study guides" },
+        "morePapers": { "type": "array", "items": { "type": "string" }, "description": "Optional extra paper files, e.g. guide-papers.json from your study guides" },
+        "papers": { "type": "string" },
+        "legends": { "type": "string" }
+      }
+    }
+  }
+}

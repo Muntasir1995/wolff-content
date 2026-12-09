@@ -1,0 +1,113 @@
+{
+  "formatVersion": 1,
+  "items": [
+    {
+      "id": "legend-hugh-owen-thomas",
+      "region": "trauma",
+      "topics": ["history", "splintage"],
+      "status": "draft",
+      "name": "Hugh Owen Thomas",
+      "years": "1834–1891",
+      "facts": [
+        "Welsh-born, from a family of Anglesey bonesetters; practised in Liverpool.",
+        "Championed enforced, uninterrupted rest for injured and diseased joints.",
+        "Designed the Thomas splint and other splints and calipers."
+      ],
+      "examRelevance": "Thomas splint (femoral shaft fractures); Thomas test for fixed flexion deformity of the hip.",
+      "unlock": { "type": "sessions", "value": 1 },
+      "sources": [
+        { "name": "Wikipedia: Hugh Owen Thomas", "version": "online", "url": "https://en.wikipedia.org/wiki/Hugh_Owen_Thomas", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "legend-robert-jones",
+      "region": "trauma",
+      "topics": ["history", "military orthopaedics"],
+      "status": "draft",
+      "name": "Sir Robert Jones",
+      "years": "1857–1933",
+      "facts": [
+        "Nephew and pupil of Hugh Owen Thomas in Liverpool.",
+        "In WW1 he promoted the Thomas splint for femoral fractures, widely credited with a dramatic fall in mortality.",
+        "A founding figure of the British Orthopaedic Association (1918)."
+      ],
+      "examRelevance": "Robert Jones bandage; splintage principles in early fracture care.",
+      "unlock": { "type": "streak", "value": 3 },
+      "sources": [
+        { "name": "Wikipedia: Robert Jones (surgeon)", "version": "online", "url": "https://en.wikipedia.org/wiki/Robert_Jones_(surgeon)", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "legend-john-charnley",
+      "region": "hip",
+      "topics": ["history", "arthroplasty"],
+      "status": "draft",
+      "name": "Sir John Charnley",
+      "years": "1911–1982",
+      "facts": [
+        "Developed low-friction arthroplasty of the hip at Wrightington Hospital.",
+        "After PTFE failed through wear, he switched to high-density polyethylene and fixed the components with PMMA cement.",
+        "Introduced clean-air enclosures and body-exhaust suits to reduce infection."
+      ],
+      "examRelevance": "The 22.225 mm head and low frictional torque; cement as grout; Charnley patient categories A/B/C.",
+      "unlock": { "type": "xp", "value": 500 },
+      "sources": [
+        { "name": "Wikipedia: John Charnley", "version": "online", "url": "https://en.wikipedia.org/wiki/John_Charnley", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "legend-ignacio-ponseti",
+      "region": "paediatrics",
+      "topics": ["history", "clubfoot"],
+      "status": "draft",
+      "name": "Ignacio Ponseti",
+      "years": "1914–2009",
+      "facts": [
+        "Spanish-born surgeon who spent his career at the University of Iowa.",
+        "Developed a non-surgical clubfoot treatment: serial manipulation and casting, an Achilles tenotomy, then a foot abduction brace.",
+        "Largely ignored for decades, his method spread worldwide from the late 1990s and replaced extensive surgical releases."
+      ],
+      "examRelevance": "Ponseti method: CAVE correction order, abduct around the talar head, never pronate; brace compliance prevents relapse.",
+      "unlock": { "type": "streak", "value": 7 },
+      "sources": [
+        { "name": "Wikipedia: Ignacio Ponseti", "version": "online", "url": "https://en.wikipedia.org/wiki/Ignacio_Ponseti", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "legend-robert-salter",
+      "region": "paediatrics",
+      "topics": ["history", "DDH"],
+      "status": "draft",
+      "name": "Robert B. Salter",
+      "years": "1924–2010",
+      "facts": [
+        "Canadian paediatric orthopaedic surgeon at the Hospital for Sick Children, Toronto.",
+        "With W. Robert Harris, published the Salter–Harris classification of physeal injuries (1963).",
+        "Described the innominate (Salter) osteotomy for DDH and pioneered continuous passive motion research."
+      ],
+      "examRelevance": "Salter–Harris types I–V; Salter innominate osteotomy for residual acetabular dysplasia.",
+      "unlock": { "type": "sessions", "value": 10 },
+      "sources": [
+        { "name": "Wikipedia: Robert B. Salter", "version": "online", "url": "https://en.wikipedia.org/wiki/Robert_B._Salter", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "legend-gavriil-ilizarov",
+      "region": "trauma",
+      "topics": ["history", "external fixation"],
+      "status": "draft",
+      "name": "Gavriil Ilizarov",
+      "years": "1921–1992",
+      "facts": [
+        "Soviet surgeon working in Kurgan, Siberia, far from the major centres.",
+        "Developed the circular (ring) external fixator with tensioned wires.",
+        "Described distraction osteogenesis – bone forms under gradual tension (the law of tension-stress)."
+      ],
+      "examRelevance": "Distraction osteogenesis: latency, then about 1 mm a day in divided steps, then consolidation; bone transport for defects.",
+      "unlock": { "type": "xp", "value": 1500 },
+      "sources": [
+        { "name": "Wikipedia: Gavriil Ilizarov", "version": "online", "url": "https://en.wikipedia.org/wiki/Gavriil_Ilizarov", "lastChecked": null }
+      ]
+    }
+  ]
+}

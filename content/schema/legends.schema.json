@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "legends.schema.json",
+  "title": "Legend cards (collectible history cards)",
+  "type": "object",
+  "required": ["formatVersion", "items"],
+  "properties": {
+    "formatVersion": { "const": 1 },
+    "items": {
+      "type": "array",
+      "items": {
+        "allOf": [{ "$ref": "common.schema.json#/$defs/itemBase" }],
+        "required": ["name", "years", "facts", "examRelevance", "unlock"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "years": { "type": "string", "minLength": 1, "description": "e.g. '1834–1891' or '1918'" },
+          "facts": { "type": "array", "minItems": 2, "maxItems": 3, "items": { "type": "string", "minLength": 1 } },
+          "examRelevance": { "type": "string", "minLength": 1 },
+          "unlock": {
+            "type": "object",
+            "required": ["type", "value"],
+            "additionalProperties": false,
+            "properties": {
+              "type": { "enum": ["sessions", "streak", "xp", "boss_wins"], "description": "What milestone unlocks the card" },
+              "value": { "type": "integer", "minimum": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "formatVersion": 1,
+  "items": [
+    {
+      "id": "paper-faith-2017",
+      "region": "hip",
+      "topics": ["femoral neck fracture", "internal fixation"],
+      "status": "draft",
+      "trialName": "FAITH",
+      "year": 2017,
+      "journal": "The Lancet",
+      "design": "International multicentre RCT",
+      "n": 1108,
+      "mainFinding": "In adults aged 50+ with low-energy femoral neck fractures, sliding hip screw vs cancellous screws: no significant difference in reoperation at 24 months (about 1 in 5 in both groups).",
+      "whyItMatters": [
+        "Implant choice for fixing intracapsular fractures did not change overall reoperation.",
+        "Subgroups (displaced, basicervical, smokers) hinted at SHS benefit: hypothesis only.",
+        "High failure after fixation supports arthroplasty for displaced fractures in older patients."
+      ],
+      "sources": [
+        { "name": "PubMed: FAITH Investigators, Lancet 2017", "version": "2017", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=FAITH+investigators+fracture+fixation+femoral+neck+sliding+hip+screw+cancellous+screws+Lancet+2017", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "paper-health-2019",
+      "region": "hip",
+      "topics": ["femoral neck fracture", "arthroplasty"],
+      "status": "draft",
+      "trialName": "HEALTH",
+      "year": 2019,
+      "journal": "New England Journal of Medicine",
+      "design": "International multicentre RCT",
+      "n": 1495,
+      "mainFinding": "Displaced femoral neck fracture in ambulatory adults 50+: total hip arthroplasty did not reduce secondary procedures at 24 months vs hemiarthroplasty; small, likely not clinically important, gains in function/quality of life with THA.",
+      "whyItMatters": [
+        "THA vs hemi: no difference in unplanned secondary procedures at 2 years.",
+        "Slightly better function with THA, but more dislocations reported.",
+        "Know it alongside NICE CG124 criteria for offering THA."
+      ],
+      "sources": [
+        { "name": "PubMed: HEALTH Investigators, NEJM 2019", "version": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=HEALTH+investigators+total+hip+arthroplasty+hemiarthroplasty+femoral+neck+fracture+NEJM+2019", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "paper-profher-2015",
+      "region": "shoulder_elbow",
+      "topics": ["proximal humerus fracture"],
+      "status": "draft",
+      "trialName": "ProFHER",
+      "year": 2015,
+      "journal": "JAMA",
+      "design": "UK pragmatic multicentre RCT",
+      "n": 250,
+      "mainFinding": "Adults with displaced proximal humerus fractures involving the surgical neck: no significant difference in Oxford Shoulder Score over 2 years between surgical and non-surgical treatment.",
+      "whyItMatters": [
+        "Supports non-operative care for many displaced surgical-neck fractures.",
+        "Pragmatic NHS trial: know its exclusions (e.g. fracture-dislocations, head-split).",
+        "Commonly quoted in viva discussions of proximal humerus fracture management."
+      ],
+      "sources": [
+        { "name": "PubMed: Rangan et al., JAMA 2015 (ProFHER)", "version": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rangan+ProFHER+proximal+humerus+fracture+JAMA+2015", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "paper-fashion-2018",
+      "region": "hip",
+      "topics": ["femoroacetabular impingement", "hip arthroscopy"],
+      "status": "draft",
+      "trialName": "UK FASHIoN",
+      "year": 2018,
+      "journal": "The Lancet",
+      "design": "UK pragmatic multicentre RCT",
+      "n": 348,
+      "mainFinding": "FAI syndrome: hip arthroscopy improved hip-related quality of life (iHOT-33) more than personalised hip therapy (physiotherapy-led) at 12 months.",
+      "whyItMatters": [
+        "First large RCT supporting arthroscopic surgery over structured physio for FAI syndrome.",
+        "Benefit was modest but judged clinically meaningful (iHOT-33).",
+        "Know the comparator: personalised hip therapy, not 'no treatment'."
+      ],
+      "sources": [
+        { "name": "PubMed: Griffin et al., Lancet 2018 (UK FASHIoN)", "version": "2018", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Griffin+UK+FASHIoN+hip+arthroscopy+femoroacetabular+impingement+Lancet+2018", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "paper-topkat-2019",
+      "region": "knee",
+      "topics": ["knee arthroplasty", "unicompartmental"],
+      "status": "draft",
+      "trialName": "TOPKAT",
+      "year": 2019,
+      "journal": "The Lancet",
+      "design": "UK multicentre RCT",
+      "n": 528,
+      "mainFinding": "Medial compartment knee OA: partial (UKR) vs total knee replacement gave no significant difference in Oxford Knee Score at 5 years; UKR was more cost-effective.",
+      "whyItMatters": [
+        "Similar 5-year outcomes for UKR and TKR in suitable medial OA.",
+        "UKR more cost-effective, with similar complication and reoperation rates in this trial.",
+        "Counters the view that UKR is a 'compromise' operation when indications are right."
+      ],
+      "sources": [
+        { "name": "PubMed: Beard et al., Lancet 2019 (TOPKAT)", "version": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Beard+TOPKAT+partial+total+knee+replacement+Lancet+2019", "lastChecked": null }
+      ]
+    }
+  ]
+}

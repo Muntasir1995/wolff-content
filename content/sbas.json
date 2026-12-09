@@ -1,0 +1,209 @@
+{
+  "formatVersion": 1,
+  "items": [
+    {
+      "id": "sba-hip-001",
+      "region": "hip",
+      "topics": ["femoral neck fracture", "arthroplasty"],
+      "status": "draft",
+      "stem": "An 81-year-old woman sustains a displaced intracapsular femoral neck fracture. Before injury she lived alone, walked outdoors with one stick and has no cognitive impairment. She is medically fit for anaesthesia. What is the most appropriate management?",
+      "options": [
+        { "id": "A", "text": "Cannulated screw fixation" },
+        { "id": "B", "text": "Sliding hip screw" },
+        { "id": "C", "text": "Cemented hemiarthroplasty" },
+        { "id": "D", "text": "Total hip arthroplasty" },
+        { "id": "E", "text": "Cephalomedullary nail" }
+      ],
+      "answer": "D",
+      "explanation": "NICE CG124 recommends offering total hip arthroplasty (rather than hemiarthroplasty) for a displaced intracapsular fracture when the patient could walk independently outdoors with no more than a stick, is not cognitively impaired and is medically fit for anaesthesia and the procedure. The HEALTH trial found no reduction in secondary procedures with THA, but small functional gains, so know both the guideline and the evidence.",
+      "keyPoint": "Displaced intracapsular NOF + outdoor walker (≤1 stick) + cognitively intact + fit → offer THA (NICE).",
+      "paperIds": ["paper-health-2019", "paper-faith-2017"],
+      "sources": [
+        { "name": "NICE CG124 Hip fracture: management", "version": "2011 (check latest update)", "url": "https://www.nice.org.uk/guidance/cg124", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-knee-001",
+      "region": "knee",
+      "topics": ["knee arthroplasty", "unicompartmental"],
+      "status": "draft",
+      "stem": "A 64-year-old man has isolated anteromedial knee osteoarthritis with a functionally intact ACL and preserved lateral compartment. Which statement is best supported by the TOPKAT trial at 5 years?",
+      "options": [
+        { "id": "A", "text": "UKR gave a significantly better Oxford Knee Score than TKR" },
+        { "id": "B", "text": "TKR had significantly fewer reoperations than UKR" },
+        { "id": "C", "text": "No significant difference in Oxford Knee Score; UKR more cost-effective" },
+        { "id": "D", "text": "UKR had significantly higher mortality" },
+        { "id": "E", "text": "TKR was more cost-effective than UKR" }
+      ],
+      "answer": "C",
+      "explanation": "TOPKAT randomised patients with medial compartment OA to partial (UKR) or total knee replacement. At 5 years there was no significant difference in Oxford Knee Score, complications or reoperations were similar, and UKR was more cost-effective.",
+      "keyPoint": "TOPKAT: UKR ≈ TKR on OKS at 5 years, and UKR is more cost-effective.",
+      "paperIds": ["paper-topkat-2019"],
+      "sources": [
+        { "name": "PubMed: Beard et al., Lancet 2019 (TOPKAT)", "version": "2019", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Beard+TOPKAT+partial+total+knee+replacement+Lancet+2019", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-fa-001",
+      "region": "foot_ankle",
+      "topics": ["Lisfranc injury", "midfoot"],
+      "status": "draft",
+      "stem": "A 32-year-old has a twisting injury to the midfoot with plantar ecchymosis. A weight-bearing radiograph shows a small avulsion fragment ('fleck sign') between the first and second metatarsal bases. Between which structures does the Lisfranc ligament run?",
+      "options": [
+        { "id": "A", "text": "Medial cuneiform to base of the second metatarsal" },
+        { "id": "B", "text": "Intermediate cuneiform to base of the first metatarsal" },
+        { "id": "C", "text": "Medial cuneiform to base of the first metatarsal" },
+        { "id": "D", "text": "Lateral cuneiform to base of the third metatarsal" },
+        { "id": "E", "text": "Navicular to base of the second metatarsal" }
+      ],
+      "answer": "A",
+      "explanation": "The Lisfranc (interosseous) ligament runs from the lateral surface of the medial cuneiform to the medial base of the second metatarsal. There is no intermetatarsal ligament between the first and second metatarsal bases, so this ligament is key to midfoot stability. Plantar ecchymosis and the fleck sign suggest injury; weight-bearing or comparison views, or CT, help if it is suspected.",
+      "keyPoint": "Lisfranc ligament: medial cuneiform → base of 2nd metatarsal. Fleck sign = avulsion.",
+      "sources": [
+        { "name": "PubMed search: Lisfranc injury review", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Lisfranc+injury+review", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-spine-001",
+      "region": "spine",
+      "topics": ["cauda equina syndrome"],
+      "status": "draft",
+      "stem": "A 45-year-old man with a known L5/S1 disc prolapse presents with new bilateral sciatica, reduced perianal sensation and difficulty starting micturition. What is the most appropriate next step?",
+      "options": [
+        { "id": "A", "text": "Review in clinic in 2 weeks" },
+        { "id": "B", "text": "Emergency MRI of the lumbosacral spine" },
+        { "id": "C", "text": "Routine outpatient MRI" },
+        { "id": "D", "text": "CT myelogram next week" },
+        { "id": "E", "text": "Caudal epidural steroid injection" }
+      ],
+      "answer": "B",
+      "explanation": "These are red flags for cauda equina syndrome. Suspected CES needs emergency MRI, with decompression as soon as possible if it is confirmed. The GIRFT national suspected CES pathway (2023) sets timelines for imaging and surgery; check its current wording.",
+      "keyPoint": "Suspected CES (bilateral sciatica, saddle/perianal change, sphincter symptoms) → emergency MRI.",
+      "sources": [
+        { "name": "GIRFT National Suspected Cauda Equina Syndrome Pathway", "version": "2023", "url": "https://gettingitrightfirsttime.co.uk/", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-se-001",
+      "region": "shoulder_elbow",
+      "topics": ["elbow instability", "terrible triad"],
+      "status": "draft",
+      "stem": "A 35-year-old falls on an outstretched hand. Radiographs show a posterior elbow dislocation and a radial head fracture. Which third injury completes the 'terrible triad'?",
+      "options": [
+        { "id": "A", "text": "Olecranon fracture" },
+        { "id": "B", "text": "Capitellum fracture" },
+        { "id": "C", "text": "Coronoid process fracture" },
+        { "id": "D", "text": "Medial epicondyle avulsion" },
+        { "id": "E", "text": "Supracondylar humeral fracture" }
+      ],
+      "answer": "C",
+      "explanation": "Terrible triad = (postero-lateral) elbow dislocation + radial head fracture + coronoid fracture. The LCL complex is usually avulsed from the lateral epicondyle. Surgery commonly works from deep to superficial: coronoid/anterior capsule, then radial head fixation or replacement, then LCL repair, and MCL repair or a hinged fixator if it is still unstable.",
+      "keyPoint": "Terrible triad: dislocation + radial head + coronoid fracture (LCL usually torn).",
+      "sources": [
+        { "name": "PubMed search: terrible triad elbow management", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=terrible+triad+elbow+management", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-se-002",
+      "region": "shoulder_elbow",
+      "topics": ["proximal humerus fracture"],
+      "status": "draft",
+      "stem": "A 72-year-old has a displaced two-part surgical neck fracture of the proximal humerus. Which statement best reflects the ProFHER trial?",
+      "options": [
+        { "id": "A", "text": "Surgery gave a significantly better Oxford Shoulder Score at 2 years" },
+        { "id": "B", "text": "No significant difference in Oxford Shoulder Score at 2 years between surgery and non-surgical care" },
+        { "id": "C", "text": "Non-surgical care had significantly more complications" },
+        { "id": "D", "text": "Surgery reduced 1-year mortality" },
+        { "id": "E", "text": "Hemiarthroplasty outperformed locking plate fixation" }
+      ],
+      "answer": "B",
+      "explanation": "ProFHER (JAMA 2015, n=250) compared surgical vs non-surgical treatment for displaced proximal humerus fractures involving the surgical neck. There was no significant difference in Oxford Shoulder Score over 2 years. It did not compare surgical techniques.",
+      "keyPoint": "ProFHER: surgery ≈ non-surgical care for displaced surgical-neck fractures (OSS at 2 years).",
+      "paperIds": ["paper-profher-2015"],
+      "sources": [
+        { "name": "PubMed: Rangan et al., JAMA 2015 (ProFHER)", "version": "2015", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Rangan+ProFHER+proximal+humerus+fracture+JAMA+2015", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-hw-001",
+      "region": "hand_wrist",
+      "topics": ["scaphoid fracture", "avascular necrosis"],
+      "status": "draft",
+      "stem": "Why is the proximal pole of the scaphoid at high risk of avascular necrosis after a waist fracture?",
+      "options": [
+        { "id": "A", "text": "Its main blood supply enters distally at the dorsal ridge and flows retrograde" },
+        { "id": "B", "text": "It is supplied mainly by the ulnar artery" },
+        { "id": "C", "text": "It is covered by thick periosteum" },
+        { "id": "D", "text": "It is largely extra-articular" },
+        { "id": "E", "text": "The volar carpal arch enters the proximal pole directly" }
+      ],
+      "answer": "A",
+      "explanation": "Most of the scaphoid, including the proximal pole, is supplied by branches of the radial artery entering the dorsal ridge (a non-articular area) distally, flowing retrograde (Gelberman & Menon). The distal tubercle has volar branches. The proximal pole is mostly covered by articular cartilage, so a waist fracture can cut off its supply.",
+      "keyPoint": "Scaphoid blood supply is retrograde (dorsal ridge, radial artery), so the proximal pole is at AVN risk.",
+      "sources": [
+        { "name": "PubMed: Gelberman & Menon, vascularity of the scaphoid, J Hand Surg 1980", "version": "1980", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Gelberman+Menon+vascularity+of+the+scaphoid+bone", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-paeds-001",
+      "region": "paediatrics",
+      "topics": ["SUFE"],
+      "status": "draft",
+      "stem": "An overweight 12-year-old boy has had 3 weeks of knee pain. He walks with an antalgic gait without crutches. Radiographs show a mild slipped upper femoral epiphysis. What is the most appropriate management?",
+      "options": [
+        { "id": "A", "text": "Hip spica cast" },
+        { "id": "B", "text": "In situ fixation with a single cannulated screw" },
+        { "id": "C", "text": "Gentle closed manipulation then pinning" },
+        { "id": "D", "text": "Non-weight-bearing and review in 6 weeks" },
+        { "id": "E", "text": "Open reduction via surgical dislocation (modified Dunn)" }
+      ],
+      "answer": "B",
+      "explanation": "He can bear weight, so this is a stable slip (Loder). Stable SUFE is usually treated with in situ fixation using a single screw placed centrally in the epiphysis, perpendicular to the physis. Avoid manipulation, which increases AVN risk. Knee pain is classic referred pain. Consider prophylactic fixation of the other hip in higher-risk patients (e.g. endocrine disorder, young age).",
+      "keyPoint": "Stable SUFE → in situ single-screw fixation; don't manipulate. Knee pain can be referred from the hip.",
+      "sources": [
+        { "name": "PubMed: Loder et al., acute SCFE: importance of physeal stability, JBJS Am 1993", "version": "1993", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=Loder+slipped+capital+femoral+epiphysis+physeal+stability+1993", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-trauma-001",
+      "region": "trauma",
+      "topics": ["open fractures", "antibiotics"],
+      "status": "draft",
+      "stem": "A 28-year-old has an open tibial shaft fracture after a motorcycle collision. According to UK guidance, when should prophylactic intravenous antibiotics be given?",
+      "options": [
+        { "id": "A", "text": "Within 1 hour of injury" },
+        { "id": "B", "text": "Within 3 hours of injury" },
+        { "id": "C", "text": "At the start of debridement only" },
+        { "id": "D", "text": "Only if the wound is longer than 1 cm" },
+        { "id": "E", "text": "Within 24 hours of injury" }
+      ],
+      "answer": "A",
+      "explanation": "NICE NG37 and the BOAST on open fractures advise IV antibiotics as soon as possible, ideally within 1 hour of injury. Debridement timing depends on the injury: immediate for highly contaminated wounds, within 12 hours for high-energy injuries and within 24 hours for others. Definitive soft-tissue cover should be done within 72 hours.",
+      "keyPoint": "Open fracture: IV antibiotics within 1 hour of injury.",
+      "sources": [
+        { "name": "NICE NG37 Fractures (complex): assessment and management", "version": "2016", "url": "https://www.nice.org.uk/guidance/ng37", "lastChecked": null },
+        { "name": "BOA – BOAST: Open fractures", "version": "2017 (check for update)", "url": "https://www.boa.ac.uk/", "lastChecked": null }
+      ]
+    },
+    {
+      "id": "sba-bs-001",
+      "region": "basic_science",
+      "topics": ["biomaterials", "Young's modulus"],
+      "status": "draft",
+      "stem": "Which of these implant materials has a Young's modulus closest to that of cortical bone?",
+      "options": [
+        { "id": "A", "text": "Cobalt-chromium-molybdenum alloy" },
+        { "id": "B", "text": "316L stainless steel" },
+        { "id": "C", "text": "Titanium alloy (Ti-6Al-4V)" },
+        { "id": "D", "text": "Solid tantalum" },
+        { "id": "E", "text": "Alumina ceramic" }
+      ],
+      "answer": "C",
+      "explanation": "Approximate values: cortical bone ~15–20 GPa; titanium alloy ~110 GPa; solid tantalum ~185 GPa; stainless steel ~200 GPa; CoCr ~210–230 GPa; alumina ~380 GPa. A lower modulus means less stress shielding (Wolff's law). Porous tantalum structures have a much lower effective modulus than the solid metal.",
+      "keyPoint": "Of the common implant metals, titanium alloy is the least stiff, so it causes less stress shielding.",
+      "sources": [
+        { "name": "PubMed search: Young's modulus orthopaedic implant materials", "version": "search link", "url": "https://pubmed.ncbi.nlm.nih.gov/?term=elastic+modulus+orthopaedic+implant+materials+stress+shielding", "lastChecked": null }
+      ]
+    }
+  ]
+}
