@@ -486,6 +486,864 @@
       "sources": [
         { "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }
       ]
+    },
+    {
+      "id": "bk-sba-spine-hangman",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "classification"
+      ],
+      "status": "draft",
+      "stem": "A 28-year-old driver has a high-speed frontal collision. CT shows bilateral C2 pars fractures with 2 mm of C2-on-C3 translation and no angulation. The C2/3 facets are congruent and he is neurologically intact. What is the most appropriate management?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Posterior C1–C3 instrumented fusion"
+        },
+        {
+          "id": "B",
+          "text": "Halo traction followed by a halo vest"
+        },
+        {
+          "id": "C",
+          "text": "Rigid cervical collar"
+        },
+        {
+          "id": "D",
+          "text": "Anterior C2/3 discectomy and fusion"
+        },
+        {
+          "id": "E",
+          "text": "Soft collar for comfort only"
+        }
+      ],
+      "answer": "C",
+      "explanation": "This is a Levine–Edwards type I hangman's fracture (traumatic spondylolisthesis of C2): under 3 mm translation and no angulation, so it is stable and heals in a rigid collar or orthosis. Greater translation with angulation (type II) is reduced and held in a halo; type IIa (angulation, little translation) must not be put in traction; type III (with facet dislocation) needs surgery. A soft collar gives no real stability.",
+      "keyPoint": "Hangman's fracture <3 mm translation, no angulation (Levine–Edwards I) = stable → rigid collar.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-jefferson",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "imaging"
+      ],
+      "status": "draft",
+      "stem": "A 40-year-old man dives into a shallow pool and strikes the top of his head. CT shows a four-part fracture of the C1 ring. Which finding most strongly suggests that the transverse atlantal ligament is also torn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Combined overhang of the C1 lateral masses beyond C2 of 8 mm on the coronal view"
+        },
+        {
+          "id": "B",
+          "text": "Atlanto-dens interval of 2 mm on the lateral view"
+        },
+        {
+          "id": "C",
+          "text": "An isolated fracture of the posterior arch"
+        },
+        {
+          "id": "D",
+          "text": "Prevertebral soft tissue of 4 mm at C2"
+        },
+        {
+          "id": "E",
+          "text": "A small avulsion fragment from the anterior inferior corner of C2"
+        }
+      ],
+      "answer": "A",
+      "explanation": "In a C1 burst (Jefferson) fracture the lateral masses spread outwards. If their combined overhang beyond the C2 facets is about 7 mm or more, or the adult atlanto-dens interval exceeds 3 mm, the transverse ligament is probably torn and the injury is unstable (MRI confirms). An ADI of 2 mm and 4 mm prevertebral swelling at C2 are normal; an isolated posterior arch fracture is stable; an anteroinferior C2 avulsion is a hyperextension teardrop.",
+      "keyPoint": "C1 burst: lateral mass overhang ≥7 mm or ADI >3 mm → transverse ligament torn → unstable.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-unifacet",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "radiograph signs"
+      ],
+      "status": "draft",
+      "stem": "After a fall from a horse, a 35-year-old woman has neck pain and pain radiating down the right arm into the middle finger, with no long-tract signs. The lateral radiograph shows C6 displaced forwards on C7 by about a quarter of the vertebral body depth, and on the AP view the spinous processes above C7 are rotated. What is the most likely injury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bilateral facet dislocation"
+        },
+        {
+          "id": "B",
+          "text": "Unilateral facet dislocation"
+        },
+        {
+          "id": "C",
+          "text": "Flexion teardrop fracture"
+        },
+        {
+          "id": "D",
+          "text": "Clay-shoveler's fracture"
+        },
+        {
+          "id": "E",
+          "text": "Hyperextension teardrop fracture"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Forward translation of roughly 25% with rotation of the spinous processes and a single root deficit is typical of a unilateral facet dislocation (flexion–distraction with rotation). Bilateral facet dislocation gives about 50% translation and usually cord injury. A flexion teardrop has a triangular anteroinferior body fragment with the rest of the body pushed back. A clay-shoveler's fracture is a spinous process avulsion; a hyperextension teardrop is a small anteroinferior avulsion.",
+      "keyPoint": "~25% translation + rotation + radiculopathy = unilateral facet dislocation; ~50% = bilateral.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-facet-reduction",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "imaging"
+      ],
+      "status": "draft",
+      "stem": "A 50-year-old man is intubated in the emergency department after a road traffic collision because of a head injury. CT shows a bilateral C5/6 facet dislocation. Neurological examination is not possible. What should be done before any attempt to reduce the dislocation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flexion–extension radiographs"
+        },
+        {
+          "id": "B",
+          "text": "CT angiogram of the neck"
+        },
+        {
+          "id": "C",
+          "text": "Somatosensory evoked potentials"
+        },
+        {
+          "id": "D",
+          "text": "MRI of the cervical spine"
+        },
+        {
+          "id": "E",
+          "text": "Nothing — closed reduction in tongs should start immediately"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Closed reduction with tongs before MRI is only safe in a patient who is awake, cooperative and can be examined as weights are added, because a disc herniated behind the dislocated vertebra can be pushed into the cord. In an obtunded or intubated patient an MRI is needed first. Flexion–extension films are dangerous with a dislocation. CT angiography may be useful for vertebral artery injury but does not show the disc. Evoked potentials do not replace imaging.",
+      "keyPoint": "Facet dislocation: closed reduction before MRI only if awake, cooperative and examinable; otherwise MRI first.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-halo-nerve",
+      "region": "spine",
+      "topics": [
+        "halo",
+        "nerve injury"
+      ],
+      "status": "draft",
+      "stem": "Two weeks after application of a halo vest for a C1 fracture, a 30-year-old man complains of double vision when looking to his left. His pins are tight and the pin sites are clean. Which nerve is most likely affected?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Left oculomotor nerve"
+        },
+        {
+          "id": "B",
+          "text": "Left trochlear nerve"
+        },
+        {
+          "id": "C",
+          "text": "Left supraorbital nerve"
+        },
+        {
+          "id": "D",
+          "text": "Left facial nerve"
+        },
+        {
+          "id": "E",
+          "text": "Left abducens nerve"
+        }
+      ],
+      "answer": "E",
+      "explanation": "The abducens nerve (VI) is the cranial nerve most often injured by a halo, through traction on its long intracranial course. Loss of lateral rectus gives horizontal diplopia on looking towards the affected side; it usually recovers with observation. Supraorbital nerve injury (anterior pins placed too medially) causes forehead numbness, not diplopia. Pin loosening is the commonest halo complication overall.",
+      "keyPoint": "Diplopia on lateral gaze in a halo = abducens (VI) traction palsy; usually recovers.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-slic",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "classification"
+      ],
+      "status": "draft",
+      "stem": "A 45-year-old woman falls down stairs. CT shows a C6 burst fracture. MRI shows an intact disco-ligamentous complex. She is neurologically intact. What is her Subaxial Injury Classification (SLIC) score and the usual recommendation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2 — non-operative treatment in an orthosis"
+        },
+        {
+          "id": "B",
+          "text": "3 — surgical stabilisation"
+        },
+        {
+          "id": "C",
+          "text": "4 — either option"
+        },
+        {
+          "id": "D",
+          "text": "5 — surgical stabilisation"
+        },
+        {
+          "id": "E",
+          "text": "6 — surgical stabilisation"
+        }
+      ],
+      "answer": "A",
+      "explanation": "SLIC adds three parts: morphology (compression 1, burst 2, distraction 3, rotation/translation 4), disco-ligamentous complex (intact 0, indeterminate 1, disrupted 2) and neurology (intact 0, root 1, complete cord 2, incomplete cord 3, plus 1 for continuing cord compression with a deficit). Here 2 + 0 + 0 = 2. A score of 3 or less is treated without surgery, 4 is borderline, and 5 or more favours surgery.",
+      "keyPoint": "SLIC = morphology + disco-ligamentous complex + neurology; ≤3 non-op, 4 either, ≥5 surgery.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-neurogenic-shock",
+      "region": "spine",
+      "topics": [
+        "spinal cord injury",
+        "ATLS"
+      ],
+      "status": "draft",
+      "stem": "A 22-year-old man has a complete C5 spinal cord injury after a diving accident. Blood pressure is 80/45 mmHg and pulse 50/min. His feet are warm and pink. FAST scan and pelvic radiograph are normal and there is no external bleeding. What is the most likely cause of his hypotension?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Haemorrhagic shock"
+        },
+        {
+          "id": "B",
+          "text": "Spinal shock"
+        },
+        {
+          "id": "C",
+          "text": "Cardiogenic shock from blunt cardiac injury"
+        },
+        {
+          "id": "D",
+          "text": "Neurogenic shock"
+        },
+        {
+          "id": "E",
+          "text": "Tension pneumothorax"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Injury to the cord above about T6 cuts off sympathetic outflow: vessels dilate and unopposed vagal tone slows the heart, giving hypotension with bradycardia and warm peripheries — neurogenic shock. It is treated with careful fluids, vasopressors and atropine for bradycardia, but bleeding must still be excluded first. Haemorrhage causes tachycardia and cool peripheries. 'Spinal shock' is a different thing: temporary loss of reflexes below the injury, ending when the bulbocavernosus reflex returns.",
+      "keyPoint": "Hypotension + bradycardia + warm peripheries after cord injury above T6 = neurogenic shock.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-dysreflexia",
+      "region": "spine",
+      "topics": [
+        "spinal cord injury"
+      ],
+      "status": "draft",
+      "stem": "A 30-year-old man with a complete T4 paraplegia from an old injury develops a pounding headache on the ward. He is flushed and sweating above the chest, blood pressure is 210/115 mmHg and pulse 48/min. He is lying flat with an indwelling catheter. What is the first step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give intravenous labetalol while he remains lying flat"
+        },
+        {
+          "id": "B",
+          "text": "Sit him up and check the catheter and bladder for obstruction"
+        },
+        {
+          "id": "C",
+          "text": "Arrange an urgent CT scan of the head"
+        },
+        {
+          "id": "D",
+          "text": "Insert a rectal suppository and wait 30 minutes"
+        },
+        {
+          "id": "E",
+          "text": "Give a fluid bolus"
+        }
+      ],
+      "answer": "B",
+      "explanation": "This is autonomic dysreflexia, seen with injuries at or above T6: a stimulus below the level (most often a full bladder or blocked catheter, then a loaded bowel, pressure sores or ingrown nails) triggers uncontrolled sympathetic vasoconstriction. First sit the patient up and loosen tight clothing, then find and remove the trigger — check, flush or change the catheter. Fast-acting nifedipine or GTN is used if pressure stays high. Lying flat and waiting risks stroke or seizures.",
+      "keyPoint": "Autonomic dysreflexia (lesion ≥T6): sit up, find the trigger (bladder first), then nifedipine/GTN if still high.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-brown-sequard",
+      "region": "spine",
+      "topics": [
+        "spinal cord injury"
+      ],
+      "status": "draft",
+      "stem": "A 25-year-old man is stabbed in the back just to the right of the midline at the level of T8. The knife has divided the right half of the spinal cord. What pattern of deficit is expected below the injury?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bilateral loss of motor power, pain and temperature, with preserved proprioception"
+        },
+        {
+          "id": "B",
+          "text": "Right-sided loss of pain and temperature; left-sided weakness and loss of proprioception"
+        },
+        {
+          "id": "C",
+          "text": "Weakness worse in the arms than the legs, with sacral sparing"
+        },
+        {
+          "id": "D",
+          "text": "Isolated loss of proprioception and vibration on both sides"
+        },
+        {
+          "id": "E",
+          "text": "Right-sided weakness and loss of proprioception; left-sided loss of pain and temperature"
+        }
+      ],
+      "answer": "E",
+      "explanation": "This is Brown-Séquard syndrome. The corticospinal tract and dorsal columns cross in the brainstem, so they are lost on the same side as the hemisection. The spinothalamic tract crosses within a level or two of entering the cord, so pain and temperature are lost on the opposite side. Option A is anterior cord syndrome; C is central cord syndrome; D is posterior cord syndrome. Brown-Séquard has the best prognosis of the incomplete cord syndromes; anterior cord the worst.",
+      "keyPoint": "Brown-Séquard: same-side motor and proprioception loss, opposite-side pain and temperature loss; best prognosis.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-burst",
+      "region": "spine",
+      "topics": [
+        "thoracolumbar fracture"
+      ],
+      "status": "draft",
+      "stem": "A 35-year-old roofer falls 3 m onto his feet. CT shows an L1 burst fracture with 20% loss of height, 10° of kyphosis and 25% canal compromise. MRI shows an intact posterior ligamentous complex. He is neurologically intact. What is the most appropriate management?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Posterior instrumented stabilisation"
+        },
+        {
+          "id": "B",
+          "text": "Anterior corpectomy and strut graft"
+        },
+        {
+          "id": "C",
+          "text": "Mobilise as pain allows; a brace is optional"
+        },
+        {
+          "id": "D",
+          "text": "Decompressive laminectomy"
+        },
+        {
+          "id": "E",
+          "text": "Bed rest for 6 weeks, then mobilise"
+        }
+      ],
+      "answer": "C",
+      "explanation": "A burst fracture in a neurologically intact patient with an intact posterior ligamentous complex is stable. Randomised trials found surgery did not improve pain or function over non-operative care and added complications, and others found no benefit from a brace over early mobilisation alone. Retropulsed fragments remodel over the following year. Laminectomy destabilises a burst fracture further, and prolonged bed rest adds the risks of immobility.",
+      "keyPoint": "Neurologically intact thoracolumbar burst with intact PLC: mobilise early; surgery and bracing add little.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-chance",
+      "region": "spine",
+      "topics": [
+        "thoracolumbar fracture"
+      ],
+      "status": "draft",
+      "stem": "A 9-year-old boy wearing only a lap belt in the back seat is in a head-on collision. He has a band of bruising across the lower abdomen. Radiographs show widening between the L2 and L3 spinous processes with a horizontal fracture through the L2 pedicles and body. Which associated injury is it most important to look for?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thoracic aortic injury"
+        },
+        {
+          "id": "B",
+          "text": "Sternal fracture"
+        },
+        {
+          "id": "C",
+          "text": "Pelvic ring fracture"
+        },
+        {
+          "id": "D",
+          "text": "Hollow viscus (bowel or mesenteric) injury"
+        },
+        {
+          "id": "E",
+          "text": "Calcaneal fracture"
+        }
+      ],
+      "answer": "D",
+      "explanation": "This is a Chance (flexion–distraction) injury: the spine flexes over a lap belt, so the posterior elements fail in tension. The same force crushes the bowel and mesentery against the spine, and intra-abdominal injury is common, especially with a 'seat-belt sign'. It must be looked for actively and may be missed on early CT. Calcaneal fractures go with axial loading (falls from height and burst fractures), not lap-belt injuries.",
+      "keyPoint": "Chance fracture + seat-belt sign → actively exclude bowel and mesenteric injury.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-ais-brace",
+      "region": "spine",
+      "topics": [
+        "scoliosis"
+      ],
+      "status": "draft",
+      "stem": "An 11-year-old girl who has not started her periods has a right thoracic curve with its apex at T9. The Cobb angle has increased from 22° to 32° over 6 months. Her pelvis shows Risser grade 0 and the triradiate cartilage is closing. Neurological examination is normal. What is the most appropriate management?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Repeat standing radiographs in 6 months"
+        },
+        {
+          "id": "B",
+          "text": "Full-time thoracolumbosacral brace"
+        },
+        {
+          "id": "C",
+          "text": "Posterior spinal fusion"
+        },
+        {
+          "id": "D",
+          "text": "Magnetically controlled growing rods"
+        },
+        {
+          "id": "E",
+          "text": "Scoliosis-specific exercises alone"
+        }
+      ],
+      "answer": "B",
+      "explanation": "In a skeletally immature patient (Risser 0–2, premenarchal) a curve of about 25–45° that is progressing should be braced to stop it getting worse — a brace does not correct the curve. A thoracolumbosacral orthosis suits an apex at or below about T7, worn for most of the day (the BrAIST trial showed the benefit rises with hours of wear). Observation is for curves under about 25°; fusion is for curves above about 45–50°; growing rods are for early-onset scoliosis in much younger children.",
+      "keyPoint": "Immature AIS, Cobb 25–45° and progressing → full-time brace to halt progression (it does not correct).",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-left-curve",
+      "region": "spine",
+      "topics": [
+        "scoliosis",
+        "imaging"
+      ],
+      "status": "draft",
+      "stem": "A 13-year-old girl is referred with a painless left thoracic curve with a Cobb angle of 28°. Neurological examination, including abdominal reflexes, is normal and there are no skin markings over the spine. What is the next most appropriate step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "MRI of the whole spine"
+        },
+        {
+          "id": "B",
+          "text": "Observe with repeat radiographs in 6 months"
+        },
+        {
+          "id": "C",
+          "text": "Fit a thoracolumbosacral brace"
+        },
+        {
+          "id": "D",
+          "text": "Bone scan"
+        },
+        {
+          "id": "E",
+          "text": "CT of the thoracic spine"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Typical adolescent idiopathic thoracic curves are convex to the right. A left thoracic curve is atypical and is associated with neural axis abnormalities such as syringomyelia and Chiari malformation, so it needs whole-spine MRI even when examination is normal. Other triggers for MRI are pain, abnormal neurology, juvenile or infantile onset, rapid progression and planning surgery. A bone scan would be for a painful curve suspicious of osteoid osteoma.",
+      "keyPoint": "Left thoracic curve in a child is atypical → whole-spine MRI for syrinx or Chiari.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-congenital",
+      "region": "spine",
+      "topics": [
+        "scoliosis"
+      ],
+      "status": "draft",
+      "stem": "A 2-year-old has a congenital scoliosis. Which vertebral anomaly carries the worst prognosis for progression?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Block vertebra"
+        },
+        {
+          "id": "B",
+          "text": "Single fully segmented hemivertebra"
+        },
+        {
+          "id": "C",
+          "text": "Wedge vertebra"
+        },
+        {
+          "id": "D",
+          "text": "Unilateral unsegmented bar with a contralateral hemivertebra"
+        },
+        {
+          "id": "E",
+          "text": "Unilateral unsegmented bar alone"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Progression depends on how unbalanced the growth is. A block vertebra (failure of segmentation on both sides) grows almost evenly and progresses least. A hemivertebra and a unilateral bar each tether or drive growth on one side; combining a bar on one side with a hemivertebra on the other gives the most asymmetric growth and the fastest progression, so early surgery is usual. Bracing does not control congenital curves. Screen for heart, kidney and spinal cord anomalies (echo, renal ultrasound, MRI).",
+      "keyPoint": "Congenital scoliosis: unilateral bar + contralateral hemivertebra progresses fastest; block vertebra least.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-sma",
+      "region": "spine",
+      "topics": [
+        "scoliosis"
+      ],
+      "status": "draft",
+      "stem": "A slim 15-year-old girl is 5 days after posterior spinal fusion for a large thoracic curve. She has repeated bilious vomiting and upper abdominal distension. The vomiting eases when she lies prone. Abdominal radiograph shows a dilated stomach and proximal duodenum. What is the most likely diagnosis?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Postoperative paralytic ileus"
+        },
+        {
+          "id": "B",
+          "text": "Acute pancreatitis"
+        },
+        {
+          "id": "C",
+          "text": "Adhesional small bowel obstruction"
+        },
+        {
+          "id": "D",
+          "text": "Acute cholecystitis"
+        },
+        {
+          "id": "E",
+          "text": "Superior mesenteric artery syndrome"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Correcting and lengthening the spine, especially in a thin patient, narrows the angle between the aorta and the superior mesenteric artery, which can trap the third part of the duodenum. This gives proximal obstruction with bilious vomiting that improves lying prone or on the left side. It is managed with nasogastric decompression and nutritional support (often nasojejunal or parenteral). Ileus gives generalised distension with gas throughout the bowel; adhesions are unlikely after a posterior approach.",
+      "keyPoint": "SMA (cast) syndrome after scoliosis correction: duodenum trapped between aorta and SMA → proximal obstruction.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-isthmic-root",
+      "region": "spine",
+      "topics": [
+        "spondylolisthesis",
+        "nerve injury"
+      ],
+      "status": "draft",
+      "stem": "A 38-year-old man has a grade I isthmic spondylolisthesis of L5 on S1 and right leg pain. Which nerve root is most likely to be compressed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L3"
+        },
+        {
+          "id": "B",
+          "text": "L4"
+        },
+        {
+          "id": "C",
+          "text": "L5"
+        },
+        {
+          "id": "D",
+          "text": "S1"
+        },
+        {
+          "id": "E",
+          "text": "S2"
+        }
+      ],
+      "answer": "C",
+      "explanation": "In an isthmic slip the pars defect fills with fibrocartilage and the vertebral body slides forwards, narrowing the L5/S1 foramen. The root most often affected is therefore the exiting L5 root in the foramen. The posterior arch stays behind, so the central canal is relatively spared. In contrast, a degenerative L4/5 slip with an intact arch causes central and lateral recess stenosis affecting the traversing L5 root.",
+      "keyPoint": "Isthmic L5/S1 spondylolisthesis compresses the exiting L5 root in the foramen.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-far-lateral",
+      "region": "spine",
+      "topics": [
+        "disc herniation"
+      ],
+      "status": "draft",
+      "stem": "A 55-year-old man has severe anterior thigh pain. MRI shows a far lateral (extraforaminal) disc herniation at L4/5. Which finding would you expect on examination?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Weak extensor hallucis longus"
+        },
+        {
+          "id": "B",
+          "text": "Reduced knee reflex and weak quadriceps"
+        },
+        {
+          "id": "C",
+          "text": "Reduced ankle reflex"
+        },
+        {
+          "id": "D",
+          "text": "Weak hip abduction"
+        },
+        {
+          "id": "E",
+          "text": "Saddle anaesthesia"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Lumbar roots leave beneath the pedicle of their own vertebra. A paracentral L4/5 disc catches the traversing L5 root, but a far lateral L4/5 disc lies outside the foramen and hits the exiting L4 root: anterior thigh and medial leg pain, quadriceps weakness and a reduced knee jerk. EHL weakness and weak hip abduction suggest L5; a reduced ankle jerk suggests S1; saddle anaesthesia suggests cauda equina syndrome. A far lateral disc can be reached through the Wiltse paraspinal approach.",
+      "keyPoint": "Paracentral disc hits the traversing root; far lateral disc hits the exiting root (L4/5 far lateral → L4).",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-gadolinium",
+      "region": "spine",
+      "topics": [
+        "disc herniation",
+        "imaging"
+      ],
+      "status": "draft",
+      "stem": "Eight months after an L5/S1 microdiscectomy, a 42-year-old woman has recurrent S1 sciatica. MRI with gadolinium contrast shows abnormal tissue next to the S1 root. Which appearance most suggests a recurrent disc herniation rather than epidural scar?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Material that does not enhance centrally, with a thin rim of enhancement"
+        },
+        {
+          "id": "B",
+          "text": "Material that enhances evenly throughout"
+        },
+        {
+          "id": "C",
+          "text": "Material that lies only in the laminotomy defect"
+        },
+        {
+          "id": "D",
+          "text": "High signal in the facet joints on T2"
+        },
+        {
+          "id": "E",
+          "text": "Ring enhancement of the disc space with end-plate oedema"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Scar tissue is vascular and enhances throughout after gadolinium. Disc material is avascular, so it does not enhance in its centre, though inflamed tissue around it may give a thin rim of enhancement. Scar commonly lies in the laminotomy defect and around the root. Disc-space enhancement with end-plate oedema suggests discitis.",
+      "keyPoint": "After discectomy, gadolinium MRI: scar enhances evenly; recurrent disc does not enhance (rim only).",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-mscc",
+      "region": "spine",
+      "topics": [
+        "metastatic spinal cord compression",
+        "NICE"
+      ],
+      "status": "draft",
+      "stem": "A 68-year-old man with known prostate cancer has 3 weeks of thoracic back pain that wakes him at night, and 2 days of leg heaviness and unsteady walking. What is the most appropriate next step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Plain radiographs of the thoracic spine"
+        },
+        {
+          "id": "B",
+          "text": "Isotope bone scan"
+        },
+        {
+          "id": "C",
+          "text": "Outpatient MRI within 1 week"
+        },
+        {
+          "id": "D",
+          "text": "Urgent MRI of the whole spine, within 24 hours"
+        },
+        {
+          "id": "E",
+          "text": "Start radiotherapy before imaging"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Back pain plus new neurological symptoms in a patient with cancer means suspected metastatic spinal cord compression. Contact the MSCC coordinator straight away, give dexamethasone, keep the spine aligned until stability is assessed, and get an MRI of the whole spine as soon as possible and within 24 hours. A 1-week MRI is for pain suggesting spinal metastases without neurology. Plain films and bone scans miss cord compression. The book quotes NICE 2008 (CG75); this was replaced by NICE NG234 (2023), which still asks for urgent MRI.",
+      "keyPoint": "Cancer + back pain + new neurology = suspected MSCC → urgent whole-spine MRI within 24 h and steroids.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        },
+        {
+          "name": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+          "version": "2023",
+          "url": "https://www.nice.org.uk/guidance/ng234",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-sba-spine-acdf-horner",
+      "region": "spine",
+      "topics": [
+        "surgical approach",
+        "nerve injury"
+      ],
+      "status": "draft",
+      "stem": "The morning after a right-sided anterior C6/7 discectomy and fusion, a 52-year-old woman has a drooping right eyelid and a small right pupil. Her voice and swallowing are normal. Which structure was most likely injured?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Right recurrent laryngeal nerve"
+        },
+        {
+          "id": "B",
+          "text": "Hypoglossal nerve"
+        },
+        {
+          "id": "C",
+          "text": "Superior laryngeal nerve"
+        },
+        {
+          "id": "D",
+          "text": "Vagus nerve"
+        },
+        {
+          "id": "E",
+          "text": "Cervical sympathetic chain"
+        }
+      ],
+      "answer": "E",
+      "explanation": "Ptosis and miosis are Horner's syndrome. The cervical sympathetic chain lies on the front of longus colli lateral to the vertebral bodies, and is damaged by dissecting or retracting too far laterally. It is protected by lifting longus colli off the bone subperiosteally and keeping retractor blades under it. Recurrent laryngeal nerve injury causes hoarseness (similar rates from either side); superior laryngeal nerve injury affects high-pitched voice; hypoglossal injury (higher approaches) weakens the tongue.",
+      "keyPoint": "Horner's after ACDF = sympathetic chain on longus colli; stay subperiosteal under longus colli.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
     }
   ]
 }
