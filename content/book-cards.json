@@ -181,6 +181,404 @@
       "front": "Graf classification (infant hip ultrasound, alpha angle)",
       "back": "I – ≥60°: mature\nII – 50–59°: immature (<3 months) or dysplastic\nIIc / D – 43–49° (D = decentring)\nIII / IV – <43°: head displaced (IV = labrum pushed down)",
       "sources": [{ "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.", "version": "PDF edition (cites 2020 data)", "url": "", "lastChecked": "2026-12-09" }]
+    },
+    {
+      "id": "bk-fc-class-meyerding",
+      "region": "spine",
+      "topics": [
+        "spondylolisthesis",
+        "classification"
+      ],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Meyerding grades (spondylolisthesis)",
+      "back": "Slip as % of the S1 end-plate:\nI – <25%\nII – 25–50%\nIII – 50–75%\nIV – 75–100%\nV – >100% (spondyloptosis)",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-class-wiltse",
+      "region": "spine",
+      "topics": [
+        "spondylolisthesis",
+        "classification"
+      ],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Wiltse types of spondylolisthesis",
+      "back": "I – Dysplastic (congenital facets)\nII – Isthmic (pars defect; commonest, L5/S1)\nIII – Degenerative (L4/5, women)\nIV – Traumatic (fracture other than pars)\nV – Pathological (tumour, infection)\nVI – Iatrogenic (post-surgery)",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-class-slic",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "classification"
+      ],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "SLIC score (subaxial cervical injury)",
+      "back": "Morphology: compression 1, burst 2, distraction 3, rotation/translation 4\nDisco-ligamentous: intact 0, indeterminate 1, disrupted 2\nNeuro: intact 0, root 1, complete cord 2, incomplete cord 3 (+1 ongoing compression)\n≤3 non-op · 4 either · ≥5 surgery",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-class-levine-edwards",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "classification"
+      ],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Levine–Edwards: hangman's fracture (C2 pars)",
+      "back": "I – <3 mm shift, no angulation → rigid collar\nII – >3 mm shift + angulation → reduce, halo\nIIa – angulation, little shift → NO traction; halo in extension\nIII – plus C2/3 facet dislocation → surgery",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-class-lenke",
+      "region": "spine",
+      "topics": [
+        "scoliosis",
+        "classification"
+      ],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Lenke classification (AIS)",
+      "back": "Curve type 1–6: main thoracic, double thoracic, double major, triple major, TL/lumbar, TL/lumbar + main thoracic\nLumbar modifier (CSVL vs apical lumbar body): A between pedicles, B touches body, C completely off it\nSagittal T5–12: − <10°, N 10–40°, + >40°",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-class-congenital-scoliosis",
+      "region": "spine",
+      "topics": [
+        "scoliosis",
+        "classification"
+      ],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Congenital scoliosis: types and prognosis",
+      "back": "Failure of formation: wedge, hemivertebra\nFailure of segmentation: block vertebra, unilateral bar\nWorst: unilateral bar + opposite hemivertebra\nLeast: block vertebra\nScreen: echo, renal US, MRI spine. Braces don't work.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-class-disc-herniation",
+      "region": "spine",
+      "topics": [
+        "disc herniation",
+        "classification"
+      ],
+      "status": "draft",
+      "deck": "classifications",
+      "front": "Disc herniation: protrusion vs extrusion vs sequestration",
+      "back": "Protrusion – nucleus bulges, annulus intact\nExtrusion – breaks through annulus, still attached\nSequestration – free fragment in canal; most likely to resorb on its own",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-ais-treatment",
+      "region": "spine",
+      "topics": [
+        "scoliosis"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Adolescent idiopathic scoliosis: treatment by Cobb angle (immature)",
+      "back": "<25° – observe, X-ray 6-monthly until mature\n25–45° – brace (halts, doesn't correct); TLSO if apex ≤T7, most of the day\n>45–50° – posterior fusion\nProgression risk: Risser 0–1, premenarchal, peak growth spurt",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-scoliosis-mri",
+      "region": "spine",
+      "topics": [
+        "scoliosis",
+        "imaging"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Scoliosis: when to get a whole-spine MRI",
+      "back": "Left thoracic curve\nPainful curve\nAbnormal neurology (incl. absent abdominal reflexes)\nEarly onset (infantile/juvenile)\nRapid progression\nSkin signs, cavus foot\nLooking for syrinx, Chiari, tethered cord",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-scoliosis-complications",
+      "region": "spine",
+      "topics": [
+        "scoliosis"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Complications of scoliosis surgery",
+      "back": "Pseudarthrosis (commonest)\nNeurological injury – neuromonitoring\nSMA syndrome – duodenum trapped, vomiting\nCrankshaft – posterior-only fusion in very immature spine\nFlat back – lost lumbar lordosis\nLate infection – C. acnes, keep cultures ~2 wks",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-scheuermann",
+      "region": "spine",
+      "topics": [
+        "kyphosis"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Scheuermann's kyphosis: definition and treatment",
+      "back": "≥3 adjacent vertebrae each wedged ≥5°\nSchmorl's nodes, irregular end-plates\nRigid – doesn't correct on extension (unlike postural)\nMild: physio/observe\nModerate + immature: extension brace\nLarge (~75–80°+) or painful: posterior fusion",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-cervical-landmarks",
+      "region": "spine",
+      "topics": [
+        "anatomy",
+        "surgical approach"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Neck/back surface landmarks for spinal levels",
+      "back": "C3 – hyoid\nC4/5 – thyroid cartilage\nC6 – cricoid, carotid tubercle\nC7 – vertebra prominens\nT3 – spine of scapula\nT7 – tip of scapula\nL4/5 – top of iliac crests",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-acdf-risks",
+      "region": "spine",
+      "topics": [
+        "surgical approach",
+        "nerve injury"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Anterior cervical approach (ACDF): structures at risk",
+      "back": "Recurrent laryngeal n. – hoarseness (similar either side)\nSympathetic chain on longus colli – Horner's\nOesophagus – perforation, dysphagia\nRetropharyngeal haematoma – airway emergency\nThoracic duct (low, left)\nVertebral a. – lateral to uncinate process",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-anterior-lumbar",
+      "region": "spine",
+      "topics": [
+        "surgical approach"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Anterior retroperitoneal lumbar approach: side and risks",
+      "back": "Usually from the left – aorta tolerates retraction better than IVC\nL5/S1: below the bifurcation (median sacral vessels)\nSuperior hypogastric plexus – retrograde ejaculation (blunt dissection)\nAlso: ureter, genitofemoral n. on psoas, sympathetic chain",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-halo",
+      "region": "spine",
+      "topics": [
+        "halo"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Halo: pin sites and complications",
+      "back": "Anterior pins: ~1 cm above lateral ⅔ of eyebrow, eyes closed\n(medial – supraorbital/trochlear n.; lateral – temporalis)\nPosterior: diagonally opposite, above the ear\nAdults 4 pins; children more pins, less torque\nPin loosening commonest; CN VI palsy commonest nerve",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-spinal-vs-neurogenic-shock",
+      "region": "spine",
+      "topics": [
+        "spinal cord injury"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Spinal shock vs neurogenic shock",
+      "back": "Spinal shock: reflexes lost + flaccid below injury; ends when bulbocavernosus reflex returns. Can't call it complete until over.\nNeurogenic shock: lost sympathetic tone (above ~T6) → low BP, slow pulse, warm skin. Fluids, pressors, atropine; exclude bleeding.",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-autonomic-dysreflexia",
+      "region": "spine",
+      "topics": [
+        "spinal cord injury"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Autonomic dysreflexia: who, triggers, treatment",
+      "back": "Injury at/above T6\nStimulus below level → huge BP, slow pulse, headache, flushing above level\nTriggers: bladder/catheter (commonest), bowel, sores, ingrown nail\nSit up, loosen clothes, fix trigger; then nifedipine or GTN",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-mscc",
+      "region": "spine",
+      "topics": [
+        "metastatic spinal cord compression",
+        "NICE"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Suspected metastatic spinal cord compression: first steps",
+      "back": "Contact MSCC coordinator now\nWhole-spine MRI within 24 h if neurology\nDexamethasone 16 mg (with PPI, check glucose)\nKeep spine neutral until stability known (SINS score)\nBook cites NICE 2008 – now NICE NG234 (2023)",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        },
+        {
+          "name": "NICE NG234: Spinal metastases and metastatic spinal cord compression",
+          "version": "2023",
+          "url": "https://www.nice.org.uk/guidance/ng234",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-claudication",
+      "region": "spine",
+      "topics": [
+        "spinal stenosis"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Neurogenic vs vascular claudication",
+      "back": "Neurogenic: relieved by sitting/bending forward; uphill & cycling OK; buttock/thigh; numbness; pulses normal\nVascular: relieved by standing still; uphill worse; calf; no numbness; weak pulses",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "bk-fc-pseudosubluxation",
+      "region": "spine",
+      "topics": [
+        "cervical spine fracture",
+        "radiograph signs"
+      ],
+      "status": "draft",
+      "deck": "core",
+      "front": "Paediatric C2/3 pseudosubluxation vs true injury",
+      "back": "Normal under ~8 yrs: C2 slides forward on C3 in flexion\nSwischuk line (C1 → C3 spinolaminar line): C2 should be within 2 mm\nPseudo: reduces in extension, no soft-tissue swelling\n>2 mm off the line → think true injury",
+      "sources": [
+        {
+          "name": "Concise Orthopaedic Notes: Revision Aid for FRCS – Hanoun et al.",
+          "version": "PDF edition (cites 2020 data)",
+          "url": "",
+          "lastChecked": "2026-12-11"
+        }
+      ]
     }
   ]
 }

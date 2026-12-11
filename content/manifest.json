@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "contentVersion": "2026-12-11-concise-spine",
+  "contentVersion": "2026-12-11-concise-spine-cards",
   "files": {
     "sbas": "sbas.json",
     "moreSbas": ["book-sbas.json"],
